@@ -1,0 +1,373 @@
+id,text,language,department,urgency,template_id,area,dup_group,dup_role,split
+P0001,There has been no drinking water supply in Sholinganallur for 3 days. Children and elderly residents are suffering badly. Please act immediately. Kindly do the needful.,en,Water,High,en-Water-0,Sholinganallur,,,train
+P0002,There has been no drinking water supply in Velachery for 4 days. Children and elderly residents are suffering badly. Please act immediately.,en,Water,High,en-Water-0,Velachery,,,train
+P0003,"Dear Officer, there has been no drinking water supply in Sholinganallur for 8 days. Children and elderly residents are suffering badly. Please act immediately.",en,Water,High,en-Water-0,Sholinganallur,,,train
+P0004,There has been no drinking water supply in Medavakkam for 6 days. Children and elderly residents are suffering badly. Please act immediately.,en,Water,High,en-Water-0,Medavakkam,,,train
+P0009,A water pipeline has burst on the main street in Tirupporur and water has been wasted for 9 days. Please look into this.,en,Water,Medium,en-Water-2,Tirupporur,,,train
+P0010,A water pipeline has burst on the main street in Perungalathur and water has been wasted for 5 days.,en,Water,Medium,en-Water-2,Perungalathur,,,train
+P0011,A water pipeline has burst on the main street in Perungalathur and water has been wasted for 3 days. Please look into this.,en,Water,Medium,en-Water-2,Perungalathur,,,train
+P0012,"Sir, a water pipeline has burst on the main street in Chromepet and water has been wasted for 5 days. Thank you.",en,Water,Medium,en-Water-2,Chromepet,,,train
+P0017,"Sir, water pressure in Sholinganallur is low in the mornings. Kindly look into it.",en,Water,Low,en-Water-4,Sholinganallur,,,train
+P0018,Water pressure in Velachery is low in the mornings. Kindly look into it. Please look into this.,en,Water,Low,en-Water-4,Velachery,,,train
+P0019,"Sir, water pressure in Ambattur is low in the mornings. Kindly look into it.",en,Water,Low,en-Water-4,Ambattur,,,train
+P0020,Water pressure in Perungalathur is low in the mornings. Kindly look into it. Kindly do the needful.,en,Water,Low,en-Water-4,Perungalathur,,,train
+P0021,Requesting a new public water tap near the bus stop in Pallavaram. Thank you.,en,Water,Low,en-Water-5,Pallavaram,,,train
+P0022,"Dear Officer, requesting a new public water tap near the bus stop in Sholinganallur.",en,Water,Low,en-Water-5,Sholinganallur,,,train
+P0023,"Respected Sir/Madam, requesting a new public water tap near the bus stop in Tambaram. Kindly do the needful.",en,Water,Low,en-Water-5,Tambaram,,,train
+P0024,Requesting a new public water tap near the bus stop in Sholinganallur.,en,Water,Low,en-Water-5,Sholinganallur,,,train
+P0025,"Sir, a huge pothole on the main road in Tirupporur caused an accident yesterday and a two-wheeler rider was injured. Repair it urgently. Please look into this.",en,Roads,High,en-Roads-0,Tirupporur,,,train
+P0026,A huge pothole on the main road in Ambattur caused an accident yesterday and a two-wheeler rider was injured. Repair it urgently. Thank you.,en,Roads,High,en-Roads-0,Ambattur,,,train
+P0027,A huge pothole on the main road in Pallavaram caused an accident yesterday and a two-wheeler rider was injured. Repair it urgently. Please look into this.,en,Roads,High,en-Roads-0,Pallavaram,,,train
+P0028,"Respected Sir/Madam, a huge pothole on the main road in Adyar caused an accident yesterday and a two-wheeler rider was injured. Repair it urgently.",en,Roads,High,en-Roads-0,Adyar,,,train
+P0033,The road in Tirupporur has been damaged for 9 months and needs resurfacing.,en,Roads,Medium,en-Roads-2,Tirupporur,,,train
+P0034,"Respected Sir/Madam, the road in Sholinganallur has been damaged for 4 months and needs resurfacing. Thank you.",en,Roads,Medium,en-Roads-2,Sholinganallur,,,train
+P0035,"Respected Sir/Madam, the road in Chromepet has been damaged for 6 months and needs resurfacing. Thank you.",en,Roads,Medium,en-Roads-2,Chromepet,,,train
+P0036,"Sir, the road in Guindy has been damaged for 7 months and needs resurfacing. Thank you.",en,Roads,Medium,en-Roads-2,Guindy,,,train
+P0041,The speed breaker near the school in Tambaram needs fresh paint markings. Kindly do the needful.,en,Roads,Low,en-Roads-4,Tambaram,,,train
+P0042,"Dear Officer, the speed breaker near the school in Sholinganallur needs fresh paint markings.",en,Roads,Low,en-Roads-4,Sholinganallur,,,train
+P0043,The speed breaker near the school in Tambaram needs fresh paint markings. Thank you.,en,Roads,Low,en-Roads-4,Tambaram,,,train
+P0044,"Dear Officer, the speed breaker near the school in Porur needs fresh paint markings. Kindly do the needful.",en,Roads,Low,en-Roads-4,Porur,,,train
+P0045,Requesting a new tar road for the inner lane in Guindy. Kindly do the needful.,en,Roads,Low,en-Roads-5,Guindy,,,train
+P0046,Requesting a new tar road for the inner lane in Ambattur.,en,Roads,Low,en-Roads-5,Ambattur,,,train
+P0047,Requesting a new tar road for the inner lane in Medavakkam. Please look into this.,en,Roads,Low,en-Roads-5,Medavakkam,,,train
+P0048,"Dear Officer, requesting a new tar road for the inner lane in Chromepet.",en,Roads,Low,en-Roads-5,Chromepet,,,train
+P0049,"Respected Sir/Madam, a live electric wire has snapped and fallen on the street in Tambaram. There is a danger to life. Immediate action needed. Thank you.",en,Electricity,High,en-Electricity-0,Tambaram,,,train
+P0050,"Dear Officer, a live electric wire has snapped and fallen on the street in Tambaram. There is a danger to life. Immediate action needed. Thank you.",en,Electricity,High,en-Electricity-0,Tambaram,,,train
+P0051,"Dear Officer, a live electric wire has snapped and fallen on the street in Adyar. There is a danger to life. Immediate action needed.",en,Electricity,High,en-Electricity-0,Adyar,,,train
+P0052,"Respected Sir/Madam, a live electric wire has snapped and fallen on the street in Pallavaram. There is a danger to life. Immediate action needed. Kindly do the needful.",en,Electricity,High,en-Electricity-0,Pallavaram,,,train
+P0057,There have been frequent power cuts in Pallavaram for the last 8 days.,en,Electricity,Medium,en-Electricity-2,Pallavaram,,,train
+P0058,"Sir, there have been frequent power cuts in Chromepet for the last 3 days.",en,Electricity,Medium,en-Electricity-2,Chromepet,,,train
+P0059,"Sir, there have been frequent power cuts in Porur for the last 4 days. Please look into this.",en,Electricity,Medium,en-Electricity-2,Porur,,,train
+P0060,There have been frequent power cuts in Velachery for the last 7 days. Thank you.,en,Electricity,Medium,en-Electricity-2,Velachery,,,train
+P0065,The street light near the park in Velachery is not working. Thank you.,en,Electricity,Low,en-Electricity-4,Velachery,,,train
+P0066,"Respected Sir/Madam, the street light near the park in Guindy is not working.",en,Electricity,Low,en-Electricity-4,Guindy,,,train
+P0067,The street light near the park in Ambattur is not working.,en,Electricity,Low,en-Electricity-4,Ambattur,,,train
+P0068,"Dear Officer, the street light near the park in Guindy is not working.",en,Electricity,Low,en-Electricity-4,Guindy,,,train
+P0069,"Dear Officer, requesting replacement of my faulty electricity meter in Tirupporur.",en,Electricity,Low,en-Electricity-5,Tirupporur,,,train
+P0070,Requesting replacement of my faulty electricity meter in Chromepet.,en,Electricity,Low,en-Electricity-5,Chromepet,,,train
+P0071,"Respected Sir/Madam, requesting replacement of my faulty electricity meter in Adyar.",en,Electricity,Low,en-Electricity-5,Adyar,,,train
+P0072,Requesting replacement of my faulty electricity meter in Adyar. Please look into this.,en,Electricity,Low,en-Electricity-5,Adyar,,,train
+P0073,"Sir, sewage is overflowing onto the road in Tirupporur and there is a risk of disease outbreak. Please clear it urgently. Please look into this.",en,Sanitation,High,en-Sanitation-0,Tirupporur,,,train
+P0074,"Dear Officer, sewage is overflowing onto the road in Ambattur and there is a risk of disease outbreak. Please clear it urgently. Please look into this.",en,Sanitation,High,en-Sanitation-0,Ambattur,,,train
+P0075,"Sir, sewage is overflowing onto the road in Tambaram and there is a risk of disease outbreak. Please clear it urgently.",en,Sanitation,High,en-Sanitation-0,Tambaram,,,train
+P0076,"Dear Officer, sewage is overflowing onto the road in Tirupporur and there is a risk of disease outbreak. Please clear it urgently.",en,Sanitation,High,en-Sanitation-0,Tirupporur,,,train
+P0081,Garbage has not been collected in Chromepet for 7 days and it is stinking. Thank you.,en,Sanitation,Medium,en-Sanitation-2,Chromepet,,,train
+P0082,"Dear Officer, garbage has not been collected in Medavakkam for 3 days and it is stinking.",en,Sanitation,Medium,en-Sanitation-2,Medavakkam,,,train
+P0083,"Dear Officer, garbage has not been collected in Adyar for 8 days and it is stinking. Thank you.",en,Sanitation,Medium,en-Sanitation-2,Adyar,,,train
+P0084,"Sir, garbage has not been collected in Porur for 5 days and it is stinking.",en,Sanitation,Medium,en-Sanitation-2,Porur,,,train
+P0089,"The public dustbin near the market in Chromepet is full, kindly empty it. Thank you.",en,Sanitation,Low,en-Sanitation-4,Chromepet,,,train
+P0090,"Sir, the public dustbin near the market in Ambattur is full, kindly empty it.",en,Sanitation,Low,en-Sanitation-4,Ambattur,,,train
+P0091,"Sir, the public dustbin near the market in Velachery is full, kindly empty it.",en,Sanitation,Low,en-Sanitation-4,Velachery,,,train
+P0092,"Dear Officer, the public dustbin near the market in Guindy is full, kindly empty it. Kindly do the needful.",en,Sanitation,Low,en-Sanitation-4,Guindy,,,train
+P0093,"Dear Officer, requesting more dustbins in the park at Medavakkam.",en,Sanitation,Low,en-Sanitation-5,Medavakkam,,,train
+P0094,"Dear Officer, requesting more dustbins in the park at Sholinganallur. Kindly do the needful.",en,Sanitation,Low,en-Sanitation-5,Sholinganallur,,,train
+P0095,Requesting more dustbins in the park at Sholinganallur. Kindly do the needful.,en,Sanitation,Low,en-Sanitation-5,Sholinganallur,,,train
+P0096,"Dear Officer, requesting more dustbins in the park at Chromepet.",en,Sanitation,Low,en-Sanitation-5,Chromepet,,,train
+P0097,"Dear Officer, there is no doctor in the emergency ward of the government hospital in Ambattur. Patients are in critical condition.",en,Health,High,en-Health-0,Ambattur,,,train
+P0098,There is no doctor in the emergency ward of the government hospital in Pallavaram. Patients are in critical condition. Kindly do the needful.,en,Health,High,en-Health-0,Pallavaram,,,train
+P0099,"Sir, there is no doctor in the emergency ward of the government hospital in Porur. Patients are in critical condition.",en,Health,High,en-Health-0,Porur,,,train
+P0100,"Respected Sir/Madam, there is no doctor in the emergency ward of the government hospital in Chromepet. Patients are in critical condition. Kindly do the needful.",en,Health,High,en-Health-0,Chromepet,,,train
+P0105,"Sir, medicines have not been available at the primary health centre in Porur for 3 days. Thank you.",en,Health,Medium,en-Health-2,Porur,,,train
+P0106,"Respected Sir/Madam, medicines have not been available at the primary health centre in Porur for 4 days.",en,Health,Medium,en-Health-2,Porur,,,train
+P0107,"Sir, medicines have not been available at the primary health centre in Tirupporur for 5 days.",en,Health,Medium,en-Health-2,Tirupporur,,,train
+P0108,Medicines have not been available at the primary health centre in Perungalathur for 4 days.,en,Health,Medium,en-Health-2,Perungalathur,,,train
+P0113,The waiting hall at the health centre in Sholinganallur has no seating. Kindly do the needful.,en,Health,Low,en-Health-4,Sholinganallur,,,train
+P0114,The waiting hall at the health centre in Tambaram has no seating. Please look into this.,en,Health,Low,en-Health-4,Tambaram,,,train
+P0115,"Respected Sir/Madam, the waiting hall at the health centre in Tirupporur has no seating.",en,Health,Low,en-Health-4,Tirupporur,,,train
+P0116,"Respected Sir/Madam, the waiting hall at the health centre in Velachery has no seating. Kindly do the needful.",en,Health,Low,en-Health-4,Velachery,,,train
+P0117,Requesting extended timings for the government clinic in Ambattur.,en,Health,Low,en-Health-5,Ambattur,,,train
+P0118,Requesting extended timings for the government clinic in Tirupporur. Please look into this.,en,Health,Low,en-Health-5,Tirupporur,,,train
+P0119,Requesting extended timings for the government clinic in Perungalathur. Kindly do the needful.,en,Health,Low,en-Health-5,Perungalathur,,,train
+P0120,"Dear Officer, requesting extended timings for the government clinic in Perungalathur. Please look into this.",en,Health,Low,en-Health-5,Perungalathur,,,train
+P0121,"Dear Officer, chain snatching incidents are happening at night in Sholinganallur. Women feel unsafe. Police patrol is needed immediately. Kindly do the needful.",en,Police,High,en-Police-0,Sholinganallur,,,train
+P0122,"Sir, chain snatching incidents are happening at night in Tirupporur. Women feel unsafe. Police patrol is needed immediately.",en,Police,High,en-Police-0,Tirupporur,,,train
+P0123,Chain snatching incidents are happening at night in Medavakkam. Women feel unsafe. Police patrol is needed immediately.,en,Police,High,en-Police-0,Medavakkam,,,train
+P0124,"Sir, chain snatching incidents are happening at night in Medavakkam. Women feel unsafe. Police patrol is needed immediately. Kindly do the needful.",en,Police,High,en-Police-0,Medavakkam,,,train
+P0129,Some people create trouble after drinking on a street in Perungalathur every night. Kindly do the needful.,en,Police,Medium,en-Police-2,Perungalathur,,,train
+P0130,Some people create trouble after drinking on a street in Medavakkam every night. Kindly do the needful.,en,Police,Medium,en-Police-2,Medavakkam,,,train
+P0131,"Respected Sir/Madam, some people create trouble after drinking on a street in Porur every night. Kindly do the needful.",en,Police,Medium,en-Police-2,Porur,,,train
+P0132,"Sir, some people create trouble after drinking on a street in Adyar every night. Thank you.",en,Police,Medium,en-Police-2,Adyar,,,train
+P0137,"Dear Officer, vehicles are parked wrongly near the junction in Adyar causing minor inconvenience. Thank you.",en,Police,Low,en-Police-4,Adyar,,,train
+P0138,"Respected Sir/Madam, vehicles are parked wrongly near the junction in Sholinganallur causing minor inconvenience. Please look into this.",en,Police,Low,en-Police-4,Sholinganallur,,,train
+P0139,Vehicles are parked wrongly near the junction in Guindy causing minor inconvenience. Thank you.,en,Police,Low,en-Police-4,Guindy,,,train
+P0140,Vehicles are parked wrongly near the junction in Guindy causing minor inconvenience.,en,Police,Low,en-Police-4,Guindy,,,train
+P0141,"Dear Officer, requesting a police beat box at the park in Ambattur. Kindly do the needful.",en,Police,Low,en-Police-5,Ambattur,,,train
+P0142,Requesting a police beat box at the park in Chromepet. Kindly do the needful.,en,Police,Low,en-Police-5,Chromepet,,,train
+P0143,Requesting a police beat box at the park in Velachery.,en,Police,Low,en-Police-5,Velachery,,,train
+P0144,Requesting a police beat box at the park in Tirupporur. Please look into this.,en,Police,Low,en-Police-5,Tirupporur,,,train
+P0145,மேடவாக்கம் பகுதியில் 9 நாட்களாக குடிநீர் வரவில்லை. குழந்தைகள் மற்றும் முதியவர்கள் மிகவும் சிரமப்படுகிறார்கள். உடனடியாக நடவடிக்கை எடுக்கவும். தயவுசெய்து கவனிக்கவும்.,ta,Water,High,ta-Water-0,Medavakkam,,,train
+P0146,அடையாறு பகுதியில் 8 நாட்களாக குடிநீர் வரவில்லை. குழந்தைகள் மற்றும் முதியவர்கள் மிகவும் சிரமப்படுகிறார்கள். உடனடியாக நடவடிக்கை எடுக்கவும். தயவுசெய்து கவனிக்கவும்.,ta,Water,High,ta-Water-0,Adyar,,,train
+P0147,கிண்டி பகுதியில் 6 நாட்களாக குடிநீர் வரவில்லை. குழந்தைகள் மற்றும் முதியவர்கள் மிகவும் சிரமப்படுகிறார்கள். உடனடியாக நடவடிக்கை எடுக்கவும்.,ta,Water,High,ta-Water-0,Guindy,,,train
+P0148,சோழிங்கநல்லூர் தெருவில் குடிநீர் குழாயில் உடைப்பு ஏற்பட்டு தண்ணீர் வீணாகிறது.,ta,Water,Medium,ta-Water-1,Sholinganallur,,,train
+P0149,அடையாறு தெருவில் குடிநீர் குழாயில் உடைப்பு ஏற்பட்டு தண்ணீர் வீணாகிறது. தயவுசெய்து கவனிக்கவும்.,ta,Water,Medium,ta-Water-1,Adyar,,,train
+P0150,திருப்போரூர் தெருவில் குடிநீர் குழாயில் உடைப்பு ஏற்பட்டு தண்ணீர் வீணாகிறது.,ta,Water,Medium,ta-Water-1,Tirupporur,,,train
+P0151,"அன்புடையீர், கிண்டி பகுதியில் குடிநீர் அழுத்தம் குறைவாக உள்ளது. தயவுசெய்து சரிசெய்யவும். நன்றி.",ta,Water,Low,ta-Water-2,Guindy,,,train
+P0152,"அன்புடையீர், கிண்டி பகுதியில் குடிநீர் அழுத்தம் குறைவாக உள்ளது. தயவுசெய்து சரிசெய்யவும். தயவுசெய்து கவனிக்கவும்.",ta,Water,Low,ta-Water-2,Guindy,,,train
+P0153,"அன்புடையீர், தாம்பரம் பகுதியில் குடிநீர் அழுத்தம் குறைவாக உள்ளது. தயவுசெய்து சரிசெய்யவும். தயவுசெய்து கவனிக்கவும்.",ta,Water,Low,ta-Water-2,Tambaram,,,train
+P0154,அம்பத்தூர் முக்கிய சாலையில் பெரிய பள்ளம் உள்ளது. நேற்று இருசக்கர வாகனம் விபத்துக்குள்ளானது. உடனடியாக சரிசெய்யவும். நன்றி.,ta,Roads,High,ta-Roads-0,Ambattur,,,train
+P0155,போரூர் முக்கிய சாலையில் பெரிய பள்ளம் உள்ளது. நேற்று இருசக்கர வாகனம் விபத்துக்குள்ளானது. உடனடியாக சரிசெய்யவும். நன்றி.,ta,Roads,High,ta-Roads-0,Porur,,,train
+P0156,"ஐயா, கிண்டி முக்கிய சாலையில் பெரிய பள்ளம் உள்ளது. நேற்று இருசக்கர வாகனம் விபத்துக்குள்ளானது. உடனடியாக சரிசெய்யவும்.",ta,Roads,High,ta-Roads-0,Guindy,,,train
+P0157,"ஐயா, அம்பத்தூர் சாலை 5 மாதங்களாக சேதமடைந்து உள்ளது.",ta,Roads,Medium,ta-Roads-1,Ambattur,,,train
+P0158,தாம்பரம் சாலை 4 மாதங்களாக சேதமடைந்து உள்ளது. தயவுசெய்து கவனிக்கவும்.,ta,Roads,Medium,ta-Roads-1,Tambaram,,,train
+P0159,பல்லாவரம் சாலை 4 மாதங்களாக சேதமடைந்து உள்ளது.,ta,Roads,Medium,ta-Roads-1,Pallavaram,,,train
+P0160,"ஐயா, அடையாறு தெருவில் சாலை மேடு பள்ளமாக உள்ளது, புதிய சாலை அமைக்க வேண்டும். தயவுசெய்து கவனிக்கவும்.",ta,Roads,Low,ta-Roads-2,Adyar,,,train
+P0161,"அடையாறு தெருவில் சாலை மேடு பள்ளமாக உள்ளது, புதிய சாலை அமைக்க வேண்டும். தயவுசெய்து கவனிக்கவும்.",ta,Roads,Low,ta-Roads-2,Adyar,,,train
+P0162,"ஐயா, கிண்டி தெருவில் சாலை மேடு பள்ளமாக உள்ளது, புதிய சாலை அமைக்க வேண்டும். நன்றி.",ta,Roads,Low,ta-Roads-2,Guindy,,,train
+P0163,"அன்புடையீர், அடையாறு பகுதியில் மின்கம்பி அறுந்து தெருவில் விழுந்துள்ளது. உயிருக்கு ஆபத்து உள்ளது. உடனடியாக நடவடிக்கை தேவை.",ta,Electricity,High,ta-Electricity-0,Adyar,,,train
+P0164,"ஐயா, கிண்டி பகுதியில் மின்கம்பி அறுந்து தெருவில் விழுந்துள்ளது. உயிருக்கு ஆபத்து உள்ளது. உடனடியாக நடவடிக்கை தேவை. தயவுசெய்து கவனிக்கவும்.",ta,Electricity,High,ta-Electricity-0,Guindy,,,train
+P0165,"அன்புடையீர், கிண்டி பகுதியில் மின்கம்பி அறுந்து தெருவில் விழுந்துள்ளது. உயிருக்கு ஆபத்து உள்ளது. உடனடியாக நடவடிக்கை தேவை. நன்றி.",ta,Electricity,High,ta-Electricity-0,Guindy,,,train
+P0166,"அன்புடையீர், சோழிங்கநல்லூர் பகுதியில் 8 நாட்களாக அடிக்கடி மின்வெட்டு ஏற்படுகிறது.",ta,Electricity,Medium,ta-Electricity-1,Sholinganallur,,,train
+P0167,கிண்டி பகுதியில் 4 நாட்களாக அடிக்கடி மின்வெட்டு ஏற்படுகிறது. தயவுசெய்து கவனிக்கவும்.,ta,Electricity,Medium,ta-Electricity-1,Guindy,,,train
+P0168,மேடவாக்கம் பகுதியில் 7 நாட்களாக அடிக்கடி மின்வெட்டு ஏற்படுகிறது.,ta,Electricity,Medium,ta-Electricity-1,Medavakkam,,,train
+P0169,சோழிங்கநல்லூர் தெருவில் தெருவிளக்கு எரியவில்லை. தயவுசெய்து கவனிக்கவும்.,ta,Electricity,Low,ta-Electricity-2,Sholinganallur,,,train
+P0170,"ஐயா, தாம்பரம் தெருவில் தெருவிளக்கு எரியவில்லை. தயவுசெய்து கவனிக்கவும்.",ta,Electricity,Low,ta-Electricity-2,Tambaram,,,train
+P0171,"அன்புடையீர், பெருங்களத்தூர் தெருவில் தெருவிளக்கு எரியவில்லை. நன்றி.",ta,Electricity,Low,ta-Electricity-2,Perungalathur,,,train
+P0172,"அன்புடையீர், பெருங்களத்தூர் பகுதியில் கழிவுநீர் தெருவில் பெருக்கெடுத்து ஓடுகிறது. நோய் பரவும் அபாயம் உள்ளது. நன்றி.",ta,Sanitation,High,ta-Sanitation-0,Perungalathur,,,train
+P0173,அடையாறு பகுதியில் கழிவுநீர் தெருவில் பெருக்கெடுத்து ஓடுகிறது. நோய் பரவும் அபாயம் உள்ளது. தயவுசெய்து கவனிக்கவும்.,ta,Sanitation,High,ta-Sanitation-0,Adyar,,,train
+P0174,திருப்போரூர் பகுதியில் கழிவுநீர் தெருவில் பெருக்கெடுத்து ஓடுகிறது. நோய் பரவும் அபாயம் உள்ளது. நன்றி.,ta,Sanitation,High,ta-Sanitation-0,Tirupporur,,,train
+P0175,வேளச்சேரி தெருவில் 8 நாட்களாக குப்பை அள்ளப்படவில்லை.,ta,Sanitation,Medium,ta-Sanitation-1,Velachery,,,train
+P0176,திருப்போரூர் தெருவில் 4 நாட்களாக குப்பை அள்ளப்படவில்லை.,ta,Sanitation,Medium,ta-Sanitation-1,Tirupporur,,,train
+P0177,மேடவாக்கம் தெருவில் 4 நாட்களாக குப்பை அள்ளப்படவில்லை.,ta,Sanitation,Medium,ta-Sanitation-1,Medavakkam,,,train
+P0178,"கிண்டி அருகில் குப்பைத் தொட்டி நிரம்பி உள்ளது, மாற்றித் தரவும்.",ta,Sanitation,Low,ta-Sanitation-2,Guindy,,,train
+P0179,"ஐயா, கிண்டி அருகில் குப்பைத் தொட்டி நிரம்பி உள்ளது, மாற்றித் தரவும். நன்றி.",ta,Sanitation,Low,ta-Sanitation-2,Guindy,,,train
+P0180,"தாம்பரம் அருகில் குப்பைத் தொட்டி நிரம்பி உள்ளது, மாற்றித் தரவும்.",ta,Sanitation,Low,ta-Sanitation-2,Tambaram,,,train
+P0181,அம்பத்தூர் அரசு மருத்துவமனையில் அவசர சிகிச்சைக்கு மருத்துவர் இல்லை. நோயாளிகள் ஆபத்தான நிலையில் உள்ளனர். நன்றி.,ta,Health,High,ta-Health-0,Ambattur,,,train
+P0182,"அன்புடையீர், மேடவாக்கம் அரசு மருத்துவமனையில் அவசர சிகிச்சைக்கு மருத்துவர் இல்லை. நோயாளிகள் ஆபத்தான நிலையில் உள்ளனர். தயவுசெய்து கவனிக்கவும்.",ta,Health,High,ta-Health-0,Medavakkam,,,train
+P0183,பல்லாவரம் அரசு மருத்துவமனையில் அவசர சிகிச்சைக்கு மருத்துவர் இல்லை. நோயாளிகள் ஆபத்தான நிலையில் உள்ளனர்.,ta,Health,High,ta-Health-0,Pallavaram,,,train
+P0184,"ஐயா, குரோம்பேட்டை ஆரம்ப சுகாதார நிலையத்தில் மருந்துகள் கிடைப்பதில்லை.",ta,Health,Medium,ta-Health-1,Chromepet,,,train
+P0185,மேடவாக்கம் ஆரம்ப சுகாதார நிலையத்தில் மருந்துகள் கிடைப்பதில்லை. நன்றி.,ta,Health,Medium,ta-Health-1,Medavakkam,,,train
+P0186,"ஐயா, போரூர் ஆரம்ப சுகாதார நிலையத்தில் மருந்துகள் கிடைப்பதில்லை.",ta,Health,Medium,ta-Health-1,Porur,,,train
+P0187,"ஐயா, போரூர் சுகாதார நிலையத்தில் காத்திருப்பு அறையில் இருக்கைகள் இல்லை.",ta,Health,Low,ta-Health-2,Porur,,,train
+P0188,"அன்புடையீர், அடையாறு சுகாதார நிலையத்தில் காத்திருப்பு அறையில் இருக்கைகள் இல்லை.",ta,Health,Low,ta-Health-2,Adyar,,,train
+P0189,"ஐயா, அடையாறு சுகாதார நிலையத்தில் காத்திருப்பு அறையில் இருக்கைகள் இல்லை. தயவுசெய்து கவனிக்கவும்.",ta,Health,Low,ta-Health-2,Adyar,,,train
+P0190,"ஐயா, கிண்டி பகுதியில் இரவு நேரத்தில் பெண்களிடம் செயின் பறிப்பு நடக்கிறது. உடனடியாக காவல் ரோந்து தேவை. நன்றி.",ta,Police,High,ta-Police-0,Guindy,,,train
+P0191,வேளச்சேரி பகுதியில் இரவு நேரத்தில் பெண்களிடம் செயின் பறிப்பு நடக்கிறது. உடனடியாக காவல் ரோந்து தேவை. நன்றி.,ta,Police,High,ta-Police-0,Velachery,,,train
+P0192,"அன்புடையீர், கிண்டி பகுதியில் இரவு நேரத்தில் பெண்களிடம் செயின் பறிப்பு நடக்கிறது. உடனடியாக காவல் ரோந்து தேவை. தயவுசெய்து கவனிக்கவும்.",ta,Police,High,ta-Police-0,Guindy,,,train
+P0193,"அன்புடையீர், பெருங்களத்தூர் தெருவில் இரவில் குடிபோதையில் சிலர் தகராறு செய்கிறார்கள். நன்றி.",ta,Police,Medium,ta-Police-1,Perungalathur,,,train
+P0194,தாம்பரம் தெருவில் இரவில் குடிபோதையில் சிலர் தகராறு செய்கிறார்கள். நன்றி.,ta,Police,Medium,ta-Police-1,Tambaram,,,train
+P0195,"ஐயா, அம்பத்தூர் தெருவில் இரவில் குடிபோதையில் சிலர் தகராறு செய்கிறார்கள். நன்றி.",ta,Police,Medium,ta-Police-1,Ambattur,,,train
+P0196,போரூர் அருகில் வாகனங்கள் தவறான இடத்தில் நிறுத்தப்படுகின்றன.,ta,Police,Low,ta-Police-2,Porur,,,train
+P0197,"அன்புடையீர், வேளச்சேரி அருகில் வாகனங்கள் தவறான இடத்தில் நிறுத்தப்படுகின்றன. தயவுசெய்து கவனிக்கவும்.",ta,Police,Low,ta-Police-2,Velachery,,,train
+P0198,போரூர் அருகில் வாகனங்கள் தவறான இடத்தில் நிறுத்தப்படுகின்றன. தயவுசெய்து கவனிக்கவும்.,ta,Police,Low,ta-Police-2,Porur,,,train
+P0199,"आदरणीय अधिकारी, शोलिंगनल्लूर में 8 दिनों से पीने का पानी नहीं आ रहा है। बच्चे और बुजुर्ग बहुत परेशान हैं। कृपया तुरंत कार्रवाई करें। कृपया ध्यान दें।",hi,Water,High,hi-Water-0,Sholinganallur,,,train
+P0200,"महोदय, तिरुप्पोरूर में 3 दिनों से पीने का पानी नहीं आ रहा है। बच्चे और बुजुर्ग बहुत परेशान हैं। कृपया तुरंत कार्रवाई करें।",hi,Water,High,hi-Water-0,Tirupporur,,,train
+P0201,अडयार में 8 दिनों से पीने का पानी नहीं आ रहा है। बच्चे और बुजुर्ग बहुत परेशान हैं। कृपया तुरंत कार्रवाई करें। धन्यवाद।,hi,Water,High,hi-Water-0,Adyar,,,train
+P0202,"महोदय, शोलिंगनल्लूर में पानी की पाइपलाइन टूट गई है और पानी बर्बाद हो रहा है। कृपया ध्यान दें।",hi,Water,Medium,hi-Water-1,Sholinganallur,,,train
+P0203,"महोदय, पोरुर में पानी की पाइपलाइन टूट गई है और पानी बर्बाद हो रहा है। कृपया ध्यान दें।",hi,Water,Medium,hi-Water-1,Porur,,,train
+P0204,"महोदय, पल्लावरम में पानी की पाइपलाइन टूट गई है और पानी बर्बाद हो रहा है। धन्यवाद।",hi,Water,Medium,hi-Water-1,Pallavaram,,,train
+P0205,"महोदय, पल्लावरम में पानी का दबाव कम है, कृपया ठीक करवाएँ। धन्यवाद।",hi,Water,Low,hi-Water-2,Pallavaram,,,train
+P0206,"अम्बत्तूर में पानी का दबाव कम है, कृपया ठीक करवाएँ।",hi,Water,Low,hi-Water-2,Ambattur,,,train
+P0207,"पेरुंगलथूर में पानी का दबाव कम है, कृपया ठीक करवाएँ।",hi,Water,Low,hi-Water-2,Perungalathur,,,train
+P0208,"आदरणीय अधिकारी, वेलाचेरी की मुख्य सड़क पर बड़ा गड्ढा है। कल एक बाइक सवार दुर्घटना का शिकार हुआ। तुरंत मरम्मत करें। धन्यवाद।",hi,Roads,High,hi-Roads-0,Velachery,,,train
+P0209,"महोदय, पल्लावरम की मुख्य सड़क पर बड़ा गड्ढा है। कल एक बाइक सवार दुर्घटना का शिकार हुआ। तुरंत मरम्मत करें।",hi,Roads,High,hi-Roads-0,Pallavaram,,,train
+P0210,वेलाचेरी की मुख्य सड़क पर बड़ा गड्ढा है। कल एक बाइक सवार दुर्घटना का शिकार हुआ। तुरंत मरम्मत करें। धन्यवाद।,hi,Roads,High,hi-Roads-0,Velachery,,,train
+P0211,ताम्बरम की सड़क 5 महीनों से टूटी हुई है।,hi,Roads,Medium,hi-Roads-1,Tambaram,,,train
+P0212,अम्बत्तूर की सड़क 3 महीनों से टूटी हुई है। धन्यवाद।,hi,Roads,Medium,hi-Roads-1,Ambattur,,,train
+P0213,"आदरणीय अधिकारी, पल्लावरम की सड़क 4 महीनों से टूटी हुई है।",hi,Roads,Medium,hi-Roads-1,Pallavaram,,,train
+P0214,"महोदय, तिरुप्पोरूर की गली में सड़क ऊबड़-खाबड़ है, नई सड़क बनवाई जाए। कृपया ध्यान दें।",hi,Roads,Low,hi-Roads-2,Tirupporur,,,train
+P0215,"महोदय, गिंडी की गली में सड़क ऊबड़-खाबड़ है, नई सड़क बनवाई जाए।",hi,Roads,Low,hi-Roads-2,Guindy,,,train
+P0216,"आदरणीय अधिकारी, तिरुप्पोरूर की गली में सड़क ऊबड़-खाबड़ है, नई सड़क बनवाई जाए।",hi,Roads,Low,hi-Roads-2,Tirupporur,,,train
+P0217,"आदरणीय अधिकारी, क्रोमपेट में बिजली का तार टूटकर सड़क पर गिरा है। जान का खतरा है। तुरंत कार्रवाई करें।",hi,Electricity,High,hi-Electricity-0,Chromepet,,,train
+P0218,मेडवाक्कम में बिजली का तार टूटकर सड़क पर गिरा है। जान का खतरा है। तुरंत कार्रवाई करें।,hi,Electricity,High,hi-Electricity-0,Medavakkam,,,train
+P0219,"महोदय, ताम्बरम में बिजली का तार टूटकर सड़क पर गिरा है। जान का खतरा है। तुरंत कार्रवाई करें।",hi,Electricity,High,hi-Electricity-0,Tambaram,,,train
+P0220,"आदरणीय अधिकारी, वेलाचेरी में 3 दिनों से बार-बार बिजली कटौती हो रही है।",hi,Electricity,Medium,hi-Electricity-1,Velachery,,,train
+P0221,"आदरणीय अधिकारी, पोरुर में 6 दिनों से बार-बार बिजली कटौती हो रही है। कृपया ध्यान दें।",hi,Electricity,Medium,hi-Electricity-1,Porur,,,train
+P0222,"आदरणीय अधिकारी, अम्बत्तूर में 9 दिनों से बार-बार बिजली कटौती हो रही है। धन्यवाद।",hi,Electricity,Medium,hi-Electricity-1,Ambattur,,,train
+P0223,मेडवाक्कम की गली में स्ट्रीट लाइट नहीं जल रही है।,hi,Electricity,Low,hi-Electricity-2,Medavakkam,,,train
+P0224,वेलाचेरी की गली में स्ट्रीट लाइट नहीं जल रही है। धन्यवाद।,hi,Electricity,Low,hi-Electricity-2,Velachery,,,train
+P0225,शोलिंगनल्लूर की गली में स्ट्रीट लाइट नहीं जल रही है।,hi,Electricity,Low,hi-Electricity-2,Sholinganallur,,,train
+P0226,ताम्बरम में सीवर का गंदा पानी सड़क पर बह रहा है। बीमारी फैलने का खतरा है।,hi,Sanitation,High,hi-Sanitation-0,Tambaram,,,train
+P0227,"आदरणीय अधिकारी, तिरुप्पोरूर में सीवर का गंदा पानी सड़क पर बह रहा है। बीमारी फैलने का खतरा है। कृपया ध्यान दें।",hi,Sanitation,High,hi-Sanitation-0,Tirupporur,,,train
+P0228,अम्बत्तूर में सीवर का गंदा पानी सड़क पर बह रहा है। बीमारी फैलने का खतरा है। धन्यवाद।,hi,Sanitation,High,hi-Sanitation-0,Ambattur,,,train
+P0229,"आदरणीय अधिकारी, पल्लावरम में 5 दिनों से कचरा नहीं उठाया गया है।",hi,Sanitation,Medium,hi-Sanitation-1,Pallavaram,,,train
+P0230,"महोदय, शोलिंगनल्लूर में 4 दिनों से कचरा नहीं उठाया गया है।",hi,Sanitation,Medium,hi-Sanitation-1,Sholinganallur,,,train
+P0231,अडयार में 3 दिनों से कचरा नहीं उठाया गया है।,hi,Sanitation,Medium,hi-Sanitation-1,Adyar,,,train
+P0232,"अम्बत्तूर के पास कूड़ेदान भरा हुआ है, कृपया खाली करवाएँ।",hi,Sanitation,Low,hi-Sanitation-2,Ambattur,,,train
+P0233,"महोदय, तिरुप्पोरूर के पास कूड़ेदान भरा हुआ है, कृपया खाली करवाएँ। धन्यवाद।",hi,Sanitation,Low,hi-Sanitation-2,Tirupporur,,,train
+P0234,"आदरणीय अधिकारी, गिंडी के पास कूड़ेदान भरा हुआ है, कृपया खाली करवाएँ। धन्यवाद।",hi,Sanitation,Low,hi-Sanitation-2,Guindy,,,train
+P0235,"महोदय, पल्लावरम के सरकारी अस्पताल में इमरजेंसी में डॉक्टर नहीं है। मरीज गंभीर हालत में हैं। कृपया ध्यान दें।",hi,Health,High,hi-Health-0,Pallavaram,,,train
+P0236,गिंडी के सरकारी अस्पताल में इमरजेंसी में डॉक्टर नहीं है। मरीज गंभीर हालत में हैं। कृपया ध्यान दें।,hi,Health,High,hi-Health-0,Guindy,,,train
+P0237,"महोदय, पल्लावरम के सरकारी अस्पताल में इमरजेंसी में डॉक्टर नहीं है। मरीज गंभीर हालत में हैं।",hi,Health,High,hi-Health-0,Pallavaram,,,train
+P0238,क्रोमपेट के स्वास्थ्य केंद्र में दवाइयाँ उपलब्ध नहीं हैं। धन्यवाद।,hi,Health,Medium,hi-Health-1,Chromepet,,,train
+P0239,मेडवाक्कम के स्वास्थ्य केंद्र में दवाइयाँ उपलब्ध नहीं हैं। कृपया ध्यान दें।,hi,Health,Medium,hi-Health-1,Medavakkam,,,train
+P0240,"आदरणीय अधिकारी, पोरुर के स्वास्थ्य केंद्र में दवाइयाँ उपलब्ध नहीं हैं। धन्यवाद।",hi,Health,Medium,hi-Health-1,Porur,,,train
+P0241,"आदरणीय अधिकारी, ताम्बरम के स्वास्थ्य केंद्र के प्रतीक्षालय में बैठने की जगह नहीं है। कृपया ध्यान दें।",hi,Health,Low,hi-Health-2,Tambaram,,,train
+P0242,"महोदय, क्रोमपेट के स्वास्थ्य केंद्र के प्रतीक्षालय में बैठने की जगह नहीं है। कृपया ध्यान दें।",hi,Health,Low,hi-Health-2,Chromepet,,,train
+P0243,पेरुंगलथूर के स्वास्थ्य केंद्र के प्रतीक्षालय में बैठने की जगह नहीं है।,hi,Health,Low,hi-Health-2,Perungalathur,,,train
+P0244,"आदरणीय अधिकारी, पेरुंगलथूर में रात के समय महिलाओं से चेन स्नैचिंग हो रही है। तुरंत पुलिस गश्त की जरूरत है। धन्यवाद।",hi,Police,High,hi-Police-0,Perungalathur,,,train
+P0245,शोलिंगनल्लूर में रात के समय महिलाओं से चेन स्नैचिंग हो रही है। तुरंत पुलिस गश्त की जरूरत है। कृपया ध्यान दें।,hi,Police,High,hi-Police-0,Sholinganallur,,,train
+P0246,"महोदय, क्रोमपेट में रात के समय महिलाओं से चेन स्नैचिंग हो रही है। तुरंत पुलिस गश्त की जरूरत है। धन्यवाद।",hi,Police,High,hi-Police-0,Chromepet,,,train
+P0247,"आदरणीय अधिकारी, क्रोमपेट की गली में रात को शराब पीकर कुछ लोग झगड़ा करते हैं।",hi,Police,Medium,hi-Police-1,Chromepet,,,train
+P0248,"आदरणीय अधिकारी, शोलिंगनल्लूर की गली में रात को शराब पीकर कुछ लोग झगड़ा करते हैं। कृपया ध्यान दें।",hi,Police,Medium,hi-Police-1,Sholinganallur,,,train
+P0249,"महोदय, तिरुप्पोरूर की गली में रात को शराब पीकर कुछ लोग झगड़ा करते हैं। कृपया ध्यान दें।",hi,Police,Medium,hi-Police-1,Tirupporur,,,train
+P0250,शोलिंगनल्लूर के पास गाड़ियाँ गलत जगह पार्क की जा रही हैं।,hi,Police,Low,hi-Police-2,Sholinganallur,,,train
+P0251,अम्बत्तूर के पास गाड़ियाँ गलत जगह पार्क की जा रही हैं। धन्यवाद।,hi,Police,Low,hi-Police-2,Ambattur,,,train
+P0252,"आदरणीय अधिकारी, गिंडी के पास गाड़ियाँ गलत जगह पार्क की जा रही हैं।",hi,Police,Low,hi-Police-2,Guindy,,,train
+P0253,"తిరుపోరూర్ ప్రాంతంలో 8 రోజులుగా తాగునీరు రావడం లేదు. పిల్లలు, వృద్ధులు చాలా ఇబ్బంది పడుతున్నారు. వెంటనే చర్య తీసుకోండి.",te,Water,High,te-Water-0,Tirupporur,,,train
+P0254,"అంబత్తూర్ ప్రాంతంలో 7 రోజులుగా తాగునీరు రావడం లేదు. పిల్లలు, వృద్ధులు చాలా ఇబ్బంది పడుతున్నారు. వెంటనే చర్య తీసుకోండి. దయచేసి పరిశీలించండి.",te,Water,High,te-Water-0,Ambattur,,,train
+P0255,క్రోమ్‌పేట్ వీధిలో నీటి పైపు పగిలి నీరు వృథా అవుతోంది. దయచేసి పరిశీలించండి.,te,Water,Medium,te-Water-1,Chromepet,,,train
+P0256,"అయ్యా, పల్లావరం వీధిలో నీటి పైపు పగిలి నీరు వృథా అవుతోంది. దయచేసి పరిశీలించండి.",te,Water,Medium,te-Water-1,Pallavaram,,,train
+P0257,"గిండి ప్రాంతంలో నీటి ఒత్తిడి తక్కువగా ఉంది, దయచేసి సరిచేయండి. దయచేసి పరిశీలించండి.",te,Water,Low,te-Water-2,Guindy,,,train
+P0258,"గౌరవనీయులైన అధికారి గారికి, పోరూర్ ప్రాంతంలో నీటి ఒత్తిడి తక్కువగా ఉంది, దయచేసి సరిచేయండి.",te,Water,Low,te-Water-2,Porur,,,train
+P0259,మేడవాక్కం ప్రధాన రహదారిపై పెద్ద గుంత ఉంది. నిన్న ఒక బైక్ ప్రమాదానికి గురైంది. వెంటనే మరమ్మతు చేయండి.,te,Roads,High,te-Roads-0,Medavakkam,,,train
+P0260,"గౌరవనీయులైన అధికారి గారికి, అంబత్తూర్ ప్రధాన రహదారిపై పెద్ద గుంత ఉంది. నిన్న ఒక బైక్ ప్రమాదానికి గురైంది. వెంటనే మరమ్మతు చేయండి. ధన్యవాదాలు.",te,Roads,High,te-Roads-0,Ambattur,,,train
+P0261,పోరూర్ రోడ్డు 5 నెలలుగా పాడై ఉంది. ధన్యవాదాలు.,te,Roads,Medium,te-Roads-1,Porur,,,train
+P0262,"గౌరవనీయులైన అధికారి గారికి, పల్లావరం రోడ్డు 5 నెలలుగా పాడై ఉంది.",te,Roads,Medium,te-Roads-1,Pallavaram,,,train
+P0263,"గౌరవనీయులైన అధికారి గారికి, గిండి వీధిలో రోడ్డు గతుకులుగా ఉంది, కొత్త రోడ్డు వేయాలి. ధన్యవాదాలు.",te,Roads,Low,te-Roads-2,Guindy,,,train
+P0264,"గౌరవనీయులైన అధికారి గారికి, పెరుంగళత్తూర్ వీధిలో రోడ్డు గతుకులుగా ఉంది, కొత్త రోడ్డు వేయాలి. దయచేసి పరిశీలించండి.",te,Roads,Low,te-Roads-2,Perungalathur,,,train
+P0265,పెరుంగళత్తూర్ లో విద్యుత్ తీగ తెగి రోడ్డుపై పడి ఉంది. ప్రాణాపాయం ఉంది. వెంటనే చర్య తీసుకోండి.,te,Electricity,High,te-Electricity-0,Perungalathur,,,train
+P0266,మేడవాక్కం లో విద్యుత్ తీగ తెగి రోడ్డుపై పడి ఉంది. ప్రాణాపాయం ఉంది. వెంటనే చర్య తీసుకోండి. దయచేసి పరిశీలించండి.,te,Electricity,High,te-Electricity-0,Medavakkam,,,train
+P0267,"గౌరవనీయులైన అధికారి గారికి, తిరుపోరూర్ ప్రాంతంలో 5 రోజులుగా తరచుగా కరెంటు కోతలు ఉన్నాయి. దయచేసి పరిశీలించండి.",te,Electricity,Medium,te-Electricity-1,Tirupporur,,,train
+P0268,అడయార్ ప్రాంతంలో 8 రోజులుగా తరచుగా కరెంటు కోతలు ఉన్నాయి. దయచేసి పరిశీలించండి.,te,Electricity,Medium,te-Electricity-1,Adyar,,,train
+P0269,"అయ్యా, తిరుపోరూర్ వీధిలో వీధి దీపం వెలగడం లేదు.",te,Electricity,Low,te-Electricity-2,Tirupporur,,,train
+P0270,"గౌరవనీయులైన అధికారి గారికి, గిండి వీధిలో వీధి దీపం వెలగడం లేదు.",te,Electricity,Low,te-Electricity-2,Guindy,,,train
+P0271,"గౌరవనీయులైన అధికారి గారికి, పల్లావరం లో డ్రైనేజీ మురుగు నీరు రోడ్డుపై పొంగి ప్రవహిస్తోంది. వ్యాధులు వ్యాపించే ప్రమాదం ఉంది.",te,Sanitation,High,te-Sanitation-0,Pallavaram,,,train
+P0272,"అయ్యా, క్రోమ్‌పేట్ లో డ్రైనేజీ మురుగు నీరు రోడ్డుపై పొంగి ప్రవహిస్తోంది. వ్యాధులు వ్యాపించే ప్రమాదం ఉంది. ధన్యవాదాలు.",te,Sanitation,High,te-Sanitation-0,Chromepet,,,train
+P0273,"గౌరవనీయులైన అధికారి గారికి, మేడవాక్కం లో 8 రోజులుగా చెత్త తీయడం లేదు.",te,Sanitation,Medium,te-Sanitation-1,Medavakkam,,,train
+P0274,"గౌరవనీయులైన అధికారి గారికి, పెరుంగళత్తూర్ లో 9 రోజులుగా చెత్త తీయడం లేదు. ధన్యవాదాలు.",te,Sanitation,Medium,te-Sanitation-1,Perungalathur,,,train
+P0275,"గౌరవనీయులైన అధికారి గారికి, శోళింగనల్లూరు దగ్గర చెత్త డబ్బా నిండిపోయింది, దయచేసి ఖాళీ చేయించండి.",te,Sanitation,Low,te-Sanitation-2,Sholinganallur,,,train
+P0276,"మేడవాక్కం దగ్గర చెత్త డబ్బా నిండిపోయింది, దయచేసి ఖాళీ చేయించండి. ధన్యవాదాలు.",te,Sanitation,Low,te-Sanitation-2,Medavakkam,,,train
+P0277,వేలచ్చేరి ప్రభుత్వ ఆసుపత్రిలో అత్యవసర విభాగంలో డాక్టర్ లేరు. రోగులు ప్రమాదకర స్థితిలో ఉన్నారు. దయచేసి పరిశీలించండి.,te,Health,High,te-Health-0,Velachery,,,train
+P0278,క్రోమ్‌పేట్ ప్రభుత్వ ఆసుపత్రిలో అత్యవసర విభాగంలో డాక్టర్ లేరు. రోగులు ప్రమాదకర స్థితిలో ఉన్నారు. దయచేసి పరిశీలించండి.,te,Health,High,te-Health-0,Chromepet,,,train
+P0279,"అయ్యా, తాంబరం ప్రాథమిక ఆరోగ్య కేంద్రంలో మందులు అందుబాటులో లేవు.",te,Health,Medium,te-Health-1,Tambaram,,,train
+P0280,తిరుపోరూర్ ప్రాథమిక ఆరోగ్య కేంద్రంలో మందులు అందుబాటులో లేవు. ధన్యవాదాలు.,te,Health,Medium,te-Health-1,Tirupporur,,,train
+P0281,"గౌరవనీయులైన అధికారి గారికి, పెరుంగళత్తూర్ ఆరోగ్య కేంద్రంలో వెయిటింగ్ రూమ్‌లో కూర్చునే సదుపాయం లేదు.",te,Health,Low,te-Health-2,Perungalathur,,,train
+P0282,"గౌరవనీయులైన అధికారి గారికి, వేలచ్చేరి ఆరోగ్య కేంద్రంలో వెయిటింగ్ రూమ్‌లో కూర్చునే సదుపాయం లేదు.",te,Health,Low,te-Health-2,Velachery,,,train
+P0283,తాంబరం లో రాత్రివేళ మహిళల వద్ద గొలుసు దొంగతనాలు జరుగుతున్నాయి. వెంటనే పోలీసు గస్తీ కావాలి. దయచేసి పరిశీలించండి.,te,Police,High,te-Police-0,Tambaram,,,train
+P0284,మేడవాక్కం లో రాత్రివేళ మహిళల వద్ద గొలుసు దొంగతనాలు జరుగుతున్నాయి. వెంటనే పోలీసు గస్తీ కావాలి. దయచేసి పరిశీలించండి.,te,Police,High,te-Police-0,Medavakkam,,,train
+P0285,మేడవాక్కం వీధిలో రాత్రిళ్లు తాగి కొందరు గొడవ చేస్తున్నారు. దయచేసి పరిశీలించండి.,te,Police,Medium,te-Police-1,Medavakkam,,,train
+P0286,"గౌరవనీయులైన అధికారి గారికి, శోళింగనల్లూరు వీధిలో రాత్రిళ్లు తాగి కొందరు గొడవ చేస్తున్నారు. ధన్యవాదాలు.",te,Police,Medium,te-Police-1,Sholinganallur,,,train
+P0287,"గౌరవనీయులైన అధికారి గారికి, శోళింగనల్లూరు దగ్గర వాహనాలు తప్పుగా పార్క్ చేస్తున్నారు. ధన్యవాదాలు.",te,Police,Low,te-Police-2,Sholinganallur,,,train
+P0288,శోళింగనల్లూరు దగ్గర వాహనాలు తప్పుగా పార్క్ చేస్తున్నారు.,te,Police,Low,te-Police-2,Sholinganallur,,,train
+P0289,"Sir, guindy la 5 naala thanni varala, kids and old people romba kashtapaduraanga. Immediate ah action edunga. Pls check pannunga.",tl,Water,High,tl-Water-0,Guindy,,,train
+P0290,"Hello sir, pallavaram la 5 naala thanni varala, kids and old people romba kashtapaduraanga. Immediate ah action edunga. Thanks.",tl,Water,High,tl-Water-0,Pallavaram,,,train
+P0291,"Hello sir, velachery la 6 naala thanni varala, kids and old people romba kashtapaduraanga. Immediate ah action edunga.",tl,Water,High,tl-Water-0,Velachery,,,train
+P0292,"Sir, velachery street la water pipe udanju thanni waste aaguthu. Thanks.",tl,Water,Medium,tl-Water-1,Velachery,,,train
+P0293,Pallavaram street la water pipe udanju thanni waste aaguthu. Pls check pannunga.,tl,Water,Medium,tl-Water-1,Pallavaram,,,train
+P0294,Ambattur street la water pipe udanju thanni waste aaguthu. Pls check pannunga.,tl,Water,Medium,tl-Water-1,Ambattur,,,train
+P0295,"Ambattur main road la periya pallam irukku, yesterday oru bike accident aachu. Urgent ah fix pannunga. Thanks.",tl,Roads,High,tl-Roads-0,Ambattur,,,train
+P0296,"Velachery main road la periya pallam irukku, yesterday oru bike accident aachu. Urgent ah fix pannunga. Thanks.",tl,Roads,High,tl-Roads-0,Velachery,,,train
+P0297,"Sholinganallur main road la periya pallam irukku, yesterday oru bike accident aachu. Urgent ah fix pannunga.",tl,Roads,High,tl-Roads-0,Sholinganallur,,,train
+P0298,"Sholinganallur road romba mosama irukku, 8 month ah repair pannala. Thanks.",tl,Roads,Medium,tl-Roads-1,Sholinganallur,,,train
+P0299,"Sir, guindy road romba mosama irukku, 3 month ah repair pannala.",tl,Roads,Medium,tl-Roads-1,Guindy,,,train
+P0300,"Sir, chromepet road romba mosama irukku, 5 month ah repair pannala. Pls check pannunga.",tl,Roads,Medium,tl-Roads-1,Chromepet,,,train
+P0301,"Tambaram la current wire aruntu road la vizhundhuruku, uyirukku abathu. Please immediately check pannunga. Thanks.",tl,Electricity,High,tl-Electricity-0,Tambaram,,,train
+P0302,"Sir, porur la current wire aruntu road la vizhundhuruku, uyirukku abathu. Please immediately check pannunga.",tl,Electricity,High,tl-Electricity-0,Porur,,,train
+P0303,"Hello sir, ambattur la current wire aruntu road la vizhundhuruku, uyirukku abathu. Please immediately check pannunga. Thanks.",tl,Electricity,High,tl-Electricity-0,Ambattur,,,train
+P0304,"Sir, pallavaram la 9 days ah frequent ah power cut aaguthu.",tl,Electricity,Medium,tl-Electricity-1,Pallavaram,,,train
+P0305,Guindy la 3 days ah frequent ah power cut aaguthu.,tl,Electricity,Medium,tl-Electricity-1,Guindy,,,train
+P0306,"Hello sir, sholinganallur la 8 days ah frequent ah power cut aaguthu. Thanks.",tl,Electricity,Medium,tl-Electricity-1,Sholinganallur,,,train
+P0307,"Hello sir, chromepet la sewage road la overflow aaguthu, disease spread aagura risk irukku.",tl,Sanitation,High,tl-Sanitation-0,Chromepet,,,train
+P0308,"Ambattur la sewage road la overflow aaguthu, disease spread aagura risk irukku. Pls check pannunga.",tl,Sanitation,High,tl-Sanitation-0,Ambattur,,,train
+P0309,"Sir, perungalathur la sewage road la overflow aaguthu, disease spread aagura risk irukku. Pls check pannunga.",tl,Sanitation,High,tl-Sanitation-0,Perungalathur,,,train
+P0310,Sholinganallur street la 5 days ah garbage edukkala.,tl,Sanitation,Medium,tl-Sanitation-1,Sholinganallur,,,train
+P0311,"Sir, guindy street la 3 days ah garbage edukkala.",tl,Sanitation,Medium,tl-Sanitation-1,Guindy,,,train
+P0312,"Hello sir, sholinganallur street la 3 days ah garbage edukkala. Thanks.",tl,Sanitation,Medium,tl-Sanitation-1,Sholinganallur,,,train
+P0313,"Sholinganallur government hospital la emergency ku doctor illa, patients serious condition la irukkanga.",tl,Health,High,tl-Health-0,Sholinganallur,,,train
+P0314,"Sir, tirupporur government hospital la emergency ku doctor illa, patients serious condition la irukkanga. Pls check pannunga.",tl,Health,High,tl-Health-0,Tirupporur,,,train
+P0315,"Chromepet government hospital la emergency ku doctor illa, patients serious condition la irukkanga.",tl,Health,High,tl-Health-0,Chromepet,,,train
+P0316,"Sir, adyar health centre la medicine illa, pls arrange pannunga. Pls check pannunga.",tl,Health,Medium,tl-Health-1,Adyar,,,train
+P0317,"Medavakkam health centre la medicine illa, pls arrange pannunga. Pls check pannunga.",tl,Health,Medium,tl-Health-1,Medavakkam,,,train
+P0318,"Hello sir, sholinganallur health centre la medicine illa, pls arrange pannunga. Pls check pannunga.",tl,Health,Medium,tl-Health-1,Sholinganallur,,,train
+P0319,"Sir, ambattur la night time la chain snatching nadakkuthu, police patrol immediately venum.",tl,Police,High,tl-Police-0,Ambattur,,,train
+P0320,"Guindy la night time la chain snatching nadakkuthu, police patrol immediately venum. Thanks.",tl,Police,High,tl-Police-0,Guindy,,,train
+P0321,"Sir, chromepet la night time la chain snatching nadakkuthu, police patrol immediately venum. Thanks.",tl,Police,High,tl-Police-0,Chromepet,,,train
+P0322,"Sir, tirupporur street la night la konjam per kudichitu sandai podraanga.",tl,Police,Medium,tl-Police-1,Tirupporur,,,train
+P0323,"Hello sir, chromepet street la night la konjam per kudichitu sandai podraanga.",tl,Police,Medium,tl-Police-1,Chromepet,,,train
+P0324,Sholinganallur street la night la konjam per kudichitu sandai podraanga.,tl,Police,Medium,tl-Police-1,Sholinganallur,,,train
+P0325,"Dear Officer, there has been no drinking water supply in Perungalathur for 4 days. Children and elderly residents are suffering badly. Please act immediately.",en,Water,High,en-Water-0,Perungalathur,D001,A,train
+P0326,Our area Perungalathur has been without drinking water for the past 3 days. Kids and senior citizens are in a bad state. Need urgent help.,en,Water,High,en-Water-0-para,Perungalathur,D001,B,train
+P0327,"Dear Officer, there has been no drinking water supply in Velachery for 9 days. Children and elderly residents are suffering badly. Please act immediately.",en,Water,High,en-Water-0,Velachery,D002,A,train
+P0328,Our area Velachery has been without drinking water for the past 7 days. Kids and senior citizens are in a bad state. Need urgent help.,en,Water,High,en-Water-0-para,Velachery,D002,B,train
+P0329,A water pipeline has burst on the main street in Velachery and water has been wasted for 5 days. Thank you.,en,Water,Medium,en-Water-2,Velachery,D003,A,train
+P0330,"Pipe burst in Velachery, a lot of water is going waste on the main street for 3 days.",en,Water,Medium,en-Water-2-para,Velachery,D003,B,train
+P0331,A water pipeline has burst on the main street in Pallavaram and water has been wasted for 5 days.,en,Water,Medium,en-Water-2,Pallavaram,D004,A,train
+P0332,"Pipe burst in Pallavaram, a lot of water is going waste on the main street for 7 days.",en,Water,Medium,en-Water-2-para,Pallavaram,D004,B,train
+P0333,A huge pothole on the main road in Ambattur caused an accident yesterday and a two-wheeler rider was injured. Repair it urgently.,en,Roads,High,en-Roads-0,Ambattur,D005,A,train
+P0334,Yesterday a bike rider got hurt because of a very big pothole on the main road in Ambattur. Fix it as soon as possible.,en,Roads,High,en-Roads-0-para,Ambattur,D005,B,train
+P0335,A huge pothole on the main road in Tambaram caused an accident yesterday and a two-wheeler rider was injured. Repair it urgently. Thank you.,en,Roads,High,en-Roads-0,Tambaram,D006,A,train
+P0336,Yesterday a bike rider got hurt because of a very big pothole on the main road in Tambaram. Fix it as soon as possible.,en,Roads,High,en-Roads-0-para,Tambaram,D006,B,train
+P0337,The road in Tirupporur has been damaged for 5 months and needs resurfacing.,en,Roads,Medium,en-Roads-2,Tirupporur,D007,A,train
+P0338,"The road in Tirupporur is in bad condition for 8 months, it should be relaid.",en,Roads,Medium,en-Roads-2-para,Tirupporur,D007,B,train
+P0339,"Dear Officer, the road in Tambaram has been damaged for 6 months and needs resurfacing.",en,Roads,Medium,en-Roads-2,Tambaram,D008,A,train
+P0340,"The road in Tambaram is in bad condition for 8 months, it should be relaid.",en,Roads,Medium,en-Roads-2-para,Tambaram,D008,B,train
+P0341,"Sir, a live electric wire has snapped and fallen on the street in Chromepet. There is a danger to life. Immediate action needed. Thank you.",en,Electricity,High,en-Electricity-0,Chromepet,D009,A,train
+P0342,An electric wire is hanging down on the street in Chromepet after snapping. It can kill someone. Come immediately.,en,Electricity,High,en-Electricity-0-para,Chromepet,D009,B,train
+P0343,"Respected Sir/Madam, a live electric wire has snapped and fallen on the street in Guindy. There is a danger to life. Immediate action needed. Thank you.",en,Electricity,High,en-Electricity-0,Guindy,D010,A,train
+P0344,An electric wire is hanging down on the street in Guindy after snapping. It can kill someone. Come immediately.,en,Electricity,High,en-Electricity-0-para,Guindy,D010,B,train
+P0345,"Dear Officer, there have been frequent power cuts in Medavakkam for the last 8 days. Kindly do the needful.",en,Electricity,Medium,en-Electricity-2,Medavakkam,D011,A,train
+P0346,"Power keeps going off again and again in Medavakkam, this has been happening for 6 days.",en,Electricity,Medium,en-Electricity-2-para,Medavakkam,D011,B,train
+P0347,There have been frequent power cuts in Tirupporur for the last 8 days.,en,Electricity,Medium,en-Electricity-2,Tirupporur,D012,A,train
+P0348,"Power keeps going off again and again in Tirupporur, this has been happening for 6 days.",en,Electricity,Medium,en-Electricity-2-para,Tirupporur,D012,B,train
+P0349,Sewage is overflowing onto the road in Adyar and there is a risk of disease outbreak. Please clear it urgently. Please look into this.,en,Sanitation,High,en-Sanitation-0,Adyar,D013,A,train
+P0350,Drain water is flowing over the road in Adyar. People may fall ill. Please get it cleaned quickly.,en,Sanitation,High,en-Sanitation-0-para,Adyar,D013,B,train
+P0351,Sewage is overflowing onto the road in Pallavaram and there is a risk of disease outbreak. Please clear it urgently.,en,Sanitation,High,en-Sanitation-0,Pallavaram,D014,A,train
+P0352,Drain water is flowing over the road in Pallavaram. People may fall ill. Please get it cleaned quickly.,en,Sanitation,High,en-Sanitation-0-para,Pallavaram,D014,B,train
+P0353,Garbage has not been collected in Medavakkam for 3 days and it is stinking. Kindly do the needful.,en,Sanitation,Medium,en-Sanitation-2,Medavakkam,D015,A,train
+P0354,Nobody has collected the garbage in Medavakkam for 7 days and the smell is terrible.,en,Sanitation,Medium,en-Sanitation-2-para,Medavakkam,D015,B,train
+P0355,"Dear Officer, garbage has not been collected in Tambaram for 8 days and it is stinking. Thank you.",en,Sanitation,Medium,en-Sanitation-2,Tambaram,D016,A,train
+P0356,Nobody has collected the garbage in Tambaram for 8 days and the smell is terrible.,en,Sanitation,Medium,en-Sanitation-2-para,Tambaram,D016,B,train
+P0357,"Dear Officer, there is no doctor in the emergency ward of the government hospital in Perungalathur. Patients are in critical condition. Kindly do the needful.",en,Health,High,en-Health-0,Perungalathur,D017,A,train
+P0358,The emergency ward at the government hospital in Perungalathur has no doctor on duty. Patients are in serious condition.,en,Health,High,en-Health-0-para,Perungalathur,D017,B,train
+P0359,"Dear Officer, there is no doctor in the emergency ward of the government hospital in Adyar. Patients are in critical condition. Please look into this.",en,Health,High,en-Health-0,Adyar,D018,A,train
+P0360,The emergency ward at the government hospital in Adyar has no doctor on duty. Patients are in serious condition.,en,Health,High,en-Health-0-para,Adyar,D018,B,train
+P0361,"Dear Officer, medicines have not been available at the primary health centre in Pallavaram for 9 days.",en,Health,Medium,en-Health-2,Pallavaram,D019,A,train
+P0362,The primary health centre in Pallavaram has had no medicines in stock for 6 days.,en,Health,Medium,en-Health-2-para,Pallavaram,D019,B,train
+P0363,Medicines have not been available at the primary health centre in Chromepet for 6 days. Please look into this.,en,Health,Medium,en-Health-2,Chromepet,D020,A,train
+P0364,The primary health centre in Chromepet has had no medicines in stock for 5 days.,en,Health,Medium,en-Health-2-para,Chromepet,D020,B,train
+P0365,Chain snatching incidents are happening at night in Guindy. Women feel unsafe. Police patrol is needed immediately. Kindly do the needful.,en,Police,High,en-Police-0,Guindy,D021,A,train
+P0366,"Thieves are snatching chains from women at night in Guindy. Women feel unsafe, we need police patrol urgently.",en,Police,High,en-Police-0-para,Guindy,D021,B,train
+P0367,"Sir, chain snatching incidents are happening at night in Adyar. Women feel unsafe. Police patrol is needed immediately. Kindly do the needful.",en,Police,High,en-Police-0,Adyar,D022,A,train
+P0368,"Thieves are snatching chains from women at night in Adyar. Women feel unsafe, we need police patrol urgently.",en,Police,High,en-Police-0-para,Adyar,D022,B,train
+P0369,Some people create trouble after drinking on a street in Sholinganallur every night.,en,Police,Medium,en-Police-2,Sholinganallur,D023,A,train
+P0370,Every night a few men get drunk and make trouble on a street in Sholinganallur.,en,Police,Medium,en-Police-2-para,Sholinganallur,D023,B,train
+P0371,Some people create trouble after drinking on a street in Guindy every night. Kindly do the needful.,en,Police,Medium,en-Police-2,Guindy,D024,A,train
+P0372,Every night a few men get drunk and make trouble on a street in Guindy.,en,Police,Medium,en-Police-2-para,Guindy,D024,B,train
+P0373,தாம்பரம் பகுதியில் 7 நாட்களாக குடிநீர் வரவில்லை. குழந்தைகள் மற்றும் முதியவர்கள் மிகவும் சிரமப்படுகிறார்கள். உடனடியாக நடவடிக்கை எடுக்கவும். நன்றி.,ta,Water,High,ta-Water-0,Tambaram,D025,A,train
+P0374,தாம்பரம் பகுதியில் 8 நாட்களாக குடிநீர் வரவில்லை. குழந்தைகள் மற்றும் முதியவர்கள் மிகவும் சிரமப்படுகிறார்கள். உடனடியாக நடவடிக்கை எடுக்கவும். தயவுசெய்து கவனிக்கவும்.,ta,Water,High,ta-Water-0,Tambaram,D025,B,train
+P0375,"அன்புடையீர், பெருங்களத்தூர் முக்கிய சாலையில் பெரிய பள்ளம் உள்ளது. நேற்று இருசக்கர வாகனம் விபத்துக்குள்ளானது. உடனடியாக சரிசெய்யவும்.",ta,Roads,High,ta-Roads-0,Perungalathur,D026,A,train
+P0376,"ஐயா, பெருங்களத்தூர் முக்கிய சாலையில் பெரிய பள்ளம் உள்ளது. நேற்று இருசக்கர வாகனம் விபத்துக்குள்ளானது. உடனடியாக சரிசெய்யவும். நன்றி.",ta,Roads,High,ta-Roads-0,Perungalathur,D026,B,train
+P0377,குரோம்பேட்டை பகுதியில் மின்கம்பி அறுந்து தெருவில் விழுந்துள்ளது. உயிருக்கு ஆபத்து உள்ளது. உடனடியாக நடவடிக்கை தேவை.,ta,Electricity,High,ta-Electricity-0,Chromepet,D027,A,train
+P0378,"அன்புடையீர், குரோம்பேட்டை பகுதியில் மின்கம்பி அறுந்து தெருவில் விழுந்துள்ளது. உயிருக்கு ஆபத்து உள்ளது. உடனடியாக நடவடிக்கை தேவை.",ta,Electricity,High,ta-Electricity-0,Chromepet,D027,B,train
+P0379,"ஐயா, குரோம்பேட்டை பகுதியில் கழிவுநீர் தெருவில் பெருக்கெடுத்து ஓடுகிறது. நோய் பரவும் அபாயம் உள்ளது.",ta,Sanitation,High,ta-Sanitation-0,Chromepet,D028,A,train
+P0380,"அன்புடையீர், குரோம்பேட்டை பகுதியில் கழிவுநீர் தெருவில் பெருக்கெடுத்து ஓடுகிறது. நோய் பரவும் அபாயம் உள்ளது.",ta,Sanitation,High,ta-Sanitation-0,Chromepet,D028,B,train
+P0381,"ஐயா, மேடவாக்கம் அரசு மருத்துவமனையில் அவசர சிகிச்சைக்கு மருத்துவர் இல்லை. நோயாளிகள் ஆபத்தான நிலையில் உள்ளனர்.",ta,Health,High,ta-Health-0,Medavakkam,D029,A,train
+P0382,"ஐயா, மேடவாக்கம் அரசு மருத்துவமனையில் அவசர சிகிச்சைக்கு மருத்துவர் இல்லை. நோயாளிகள் ஆபத்தான நிலையில் உள்ளனர். நன்றி.",ta,Health,High,ta-Health-0,Medavakkam,D029,B,train
+P0383,பெருங்களத்தூர் பகுதியில் இரவு நேரத்தில் பெண்களிடம் செயின் பறிப்பு நடக்கிறது. உடனடியாக காவல் ரோந்து தேவை.,ta,Police,High,ta-Police-0,Perungalathur,D030,A,train
+P0384,பெருங்களத்தூர் பகுதியில் இரவு நேரத்தில் பெண்களிடம் செயின் பறிப்பு நடக்கிறது. உடனடியாக காவல் ரோந்து தேவை. தயவுசெய்து கவனிக்கவும்.,ta,Police,High,ta-Police-0,Perungalathur,D030,B,train
+P0385,क्रोमपेट में 4 दिनों से पीने का पानी नहीं आ रहा है। बच्चे और बुजुर्ग बहुत परेशान हैं। कृपया तुरंत कार्रवाई करें।,hi,Water,High,hi-Water-0,Chromepet,D031,A,train
+P0386,क्रोमपेट में 8 दिनों से पीने का पानी नहीं आ रहा है। बच्चे और बुजुर्ग बहुत परेशान हैं। कृपया तुरंत कार्रवाई करें। कृपया ध्यान दें।,hi,Water,High,hi-Water-0,Chromepet,D031,B,train
+P0387,"महोदय, अडयार की मुख्य सड़क पर बड़ा गड्ढा है। कल एक बाइक सवार दुर्घटना का शिकार हुआ। तुरंत मरम्मत करें।",hi,Roads,High,hi-Roads-0,Adyar,D032,A,train
+P0388,"महोदय, अडयार की मुख्य सड़क पर बड़ा गड्ढा है। कल एक बाइक सवार दुर्घटना का शिकार हुआ। तुरंत मरम्मत करें। धन्यवाद।",hi,Roads,High,hi-Roads-0,Adyar,D032,B,train
+P0389,मेडवाक्कम में बिजली का तार टूटकर सड़क पर गिरा है। जान का खतरा है। तुरंत कार्रवाई करें।,hi,Electricity,High,hi-Electricity-0,Medavakkam,D033,A,train
+P0390,मेडवाक्कम में बिजली का तार टूटकर सड़क पर गिरा है। जान का खतरा है। तुरंत कार्रवाई करें। धन्यवाद।,hi,Electricity,High,hi-Electricity-0,Medavakkam,D033,B,train
+P0391,"आदरणीय अधिकारी, गिंडी में सीवर का गंदा पानी सड़क पर बह रहा है। बीमारी फैलने का खतरा है। कृपया ध्यान दें।",hi,Sanitation,High,hi-Sanitation-0,Guindy,D034,A,train
+P0392,गिंडी में सीवर का गंदा पानी सड़क पर बह रहा है। बीमारी फैलने का खतरा है।,hi,Sanitation,High,hi-Sanitation-0,Guindy,D034,B,train
+P0393,पेरुंगलथूर के सरकारी अस्पताल में इमरजेंसी में डॉक्टर नहीं है। मरीज गंभीर हालत में हैं। धन्यवाद।,hi,Health,High,hi-Health-0,Perungalathur,D035,A,train
+P0394,"आदरणीय अधिकारी, पेरुंगलथूर के सरकारी अस्पताल में इमरजेंसी में डॉक्टर नहीं है। मरीज गंभीर हालत में हैं। धन्यवाद।",hi,Health,High,hi-Health-0,Perungalathur,D035,B,train
+P0395,"आदरणीय अधिकारी, तिरुप्पोरूर में रात के समय महिलाओं से चेन स्नैचिंग हो रही है। तुरंत पुलिस गश्त की जरूरत है।",hi,Police,High,hi-Police-0,Tirupporur,D036,A,train
+P0396,तिरुप्पोरूर में रात के समय महिलाओं से चेन स्नैचिंग हो रही है। तुरंत पुलिस गश्त की जरूरत है। धन्यवाद।,hi,Police,High,hi-Police-0,Tirupporur,D036,B,train
+P0397,"వేలచ్చేరి ప్రాంతంలో 9 రోజులుగా తాగునీరు రావడం లేదు. పిల్లలు, వృద్ధులు చాలా ఇబ్బంది పడుతున్నారు. వెంటనే చర్య తీసుకోండి. ధన్యవాదాలు.",te,Water,High,te-Water-0,Velachery,D037,A,train
+P0398,"అయ్యా, వేలచ్చేరి ప్రాంతంలో 5 రోజులుగా తాగునీరు రావడం లేదు. పిల్లలు, వృద్ధులు చాలా ఇబ్బంది పడుతున్నారు. వెంటనే చర్య తీసుకోండి.",te,Water,High,te-Water-0,Velachery,D037,B,train
+P0399,"గౌరవనీయులైన అధికారి గారికి, తిరుపోరూర్ ప్రధాన రహదారిపై పెద్ద గుంత ఉంది. నిన్న ఒక బైక్ ప్రమాదానికి గురైంది. వెంటనే మరమ్మతు చేయండి.",te,Roads,High,te-Roads-0,Tirupporur,D038,A,train
+P0400,"అయ్యా, తిరుపోరూర్ ప్రధాన రహదారిపై పెద్ద గుంత ఉంది. నిన్న ఒక బైక్ ప్రమాదానికి గురైంది. వెంటనే మరమ్మతు చేయండి.",te,Roads,High,te-Roads-0,Tirupporur,D038,B,train
+P0401,అడయార్ లో విద్యుత్ తీగ తెగి రోడ్డుపై పడి ఉంది. ప్రాణాపాయం ఉంది. వెంటనే చర్య తీసుకోండి. దయచేసి పరిశీలించండి.,te,Electricity,High,te-Electricity-0,Adyar,D039,A,train
+P0402,"గౌరవనీయులైన అధికారి గారికి, అడయార్ లో విద్యుత్ తీగ తెగి రోడ్డుపై పడి ఉంది. ప్రాణాపాయం ఉంది. వెంటనే చర్య తీసుకోండి.",te,Electricity,High,te-Electricity-0,Adyar,D039,B,train
+P0403,"గౌరవనీయులైన అధికారి గారికి, పెరుంగళత్తూర్ లో డ్రైనేజీ మురుగు నీరు రోడ్డుపై పొంగి ప్రవహిస్తోంది. వ్యాధులు వ్యాపించే ప్రమాదం ఉంది. దయచేసి పరిశీలించండి.",te,Sanitation,High,te-Sanitation-0,Perungalathur,D040,A,train
+P0404,"గౌరవనీయులైన అధికారి గారికి, పెరుంగళత్తూర్ లో డ్రైనేజీ మురుగు నీరు రోడ్డుపై పొంగి ప్రవహిస్తోంది. వ్యాధులు వ్యాపించే ప్రమాదం ఉంది. ధన్యవాదాలు.",te,Sanitation,High,te-Sanitation-0,Perungalathur,D040,B,train
+P0405,క్రోమ్‌పేట్ ప్రభుత్వ ఆసుపత్రిలో అత్యవసర విభాగంలో డాక్టర్ లేరు. రోగులు ప్రమాదకర స్థితిలో ఉన్నారు. ధన్యవాదాలు.,te,Health,High,te-Health-0,Chromepet,D041,A,train
+P0406,"గౌరవనీయులైన అధికారి గారికి, క్రోమ్‌పేట్ ప్రభుత్వ ఆసుపత్రిలో అత్యవసర విభాగంలో డాక్టర్ లేరు. రోగులు ప్రమాదకర స్థితిలో ఉన్నారు. ధన్యవాదాలు.",te,Health,High,te-Health-0,Chromepet,D041,B,train
+P0407,క్రోమ్‌పేట్ లో రాత్రివేళ మహిళల వద్ద గొలుసు దొంగతనాలు జరుగుతున్నాయి. వెంటనే పోలీసు గస్తీ కావాలి.,te,Police,High,te-Police-0,Chromepet,D042,A,train
+P0408,"గౌరవనీయులైన అధికారి గారికి, క్రోమ్‌పేట్ లో రాత్రివేళ మహిళల వద్ద గొలుసు దొంగతనాలు జరుగుతున్నాయి. వెంటనే పోలీసు గస్తీ కావాలి.",te,Police,High,te-Police-0,Chromepet,D042,B,train
+P0409,"Sir, adyar la 9 naala thanni varala, kids and old people romba kashtapaduraanga. Immediate ah action edunga. Thanks.",tl,Water,High,tl-Water-0,Adyar,D043,A,train
+P0410,"Sir, adyar la 4 naala thanni varala, kids and old people romba kashtapaduraanga. Immediate ah action edunga.",tl,Water,High,tl-Water-0,Adyar,D043,B,train
+P0411,"Chromepet main road la periya pallam irukku, yesterday oru bike accident aachu. Urgent ah fix pannunga.",tl,Roads,High,tl-Roads-0,Chromepet,D044,A,train
+P0412,"Sir, chromepet main road la periya pallam irukku, yesterday oru bike accident aachu. Urgent ah fix pannunga. Thanks.",tl,Roads,High,tl-Roads-0,Chromepet,D044,B,train
+P0413,"Pallavaram la current wire aruntu road la vizhundhuruku, uyirukku abathu. Please immediately check pannunga.",tl,Electricity,High,tl-Electricity-0,Pallavaram,D045,A,train
+P0414,"Pallavaram la current wire aruntu road la vizhundhuruku, uyirukku abathu. Please immediately check pannunga. Thanks.",tl,Electricity,High,tl-Electricity-0,Pallavaram,D045,B,train
+P0415,"Velachery la sewage road la overflow aaguthu, disease spread aagura risk irukku.",tl,Sanitation,High,tl-Sanitation-0,Velachery,D046,A,train
+P0416,"Hello sir, velachery la sewage road la overflow aaguthu, disease spread aagura risk irukku. Pls check pannunga.",tl,Sanitation,High,tl-Sanitation-0,Velachery,D046,B,train
+P0417,"Hello sir, medavakkam government hospital la emergency ku doctor illa, patients serious condition la irukkanga. Thanks.",tl,Health,High,tl-Health-0,Medavakkam,D047,A,train
+P0418,"Sir, medavakkam government hospital la emergency ku doctor illa, patients serious condition la irukkanga.",tl,Health,High,tl-Health-0,Medavakkam,D047,B,train
+P0419,"Hello sir, guindy la night time la chain snatching nadakkuthu, police patrol immediately venum. Pls check pannunga.",tl,Police,High,tl-Police-0,Guindy,D048,A,train
+P0420,"Sir, guindy la night time la chain snatching nadakkuthu, police patrol immediately venum. Thanks.",tl,Police,High,tl-Police-0,Guindy,D048,B,train

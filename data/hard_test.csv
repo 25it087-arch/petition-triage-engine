@@ -1,0 +1,37 @@
+id,text,language,department,urgency
+H001,"no water in our street since monday!! pls help, 3 small kids at home",en,Water,High
+H002,"tap leaking continuously near Guindy bus stop, wasting lot of water",en,Water,Medium
+H003,"big pothole near Porur signal, almost fell from my scooter, someone will die",en,Roads,High
+H004,road near Velachery market is full of small potholes since last rains,en,Roads,Medium
+H005,"sparks coming from the pole near my house in Pallavaram, please come fast",en,Electricity,High
+H006,our street lamp has been off for a week in Ambattur,en,Electricity,Low
+H007,"drainage water mixing with road in Tambaram, children walking through it",en,Sanitation,High
+H008,garbage truck skipped our lane again this week,en,Sanitation,Medium
+H009,"my father has breathing problem, PHC in Medavakkam says no oxygen, no doctor available",en,Health,High
+H010,"PHC token system is confusing, long queue every morning",en,Health,Low
+H011,"drunk men fighting with knives outside Chromepet station area, shops closing",en,Police,High
+H012,bike parked blocking our gate in Sholinganallur daily,en,Police,Low
+H013,"எங்கள் தெருவில் மூன்று நாட்களாக தண்ணீர் இல்லை, குழந்தைகள் தவிக்கிறார்கள்",ta,Water,High
+H014,சாலையில் குழி இருப்பதால் தினமும் வாகனங்கள் சிரமப்படுகின்றன,ta,Roads,Medium
+H015,"மின்மாற்றியில் இருந்து தீப்பொறி வருகிறது, உடனே வாருங்கள்",ta,Electricity,High
+H016,"தெருவில் குப்பை தொட்டி இல்லை, மக்கள் சாலையோரம் குப்பை போடுகிறார்கள்",ta,Sanitation,Low
+H017,"டெங்கு காய்ச்சல் அதிகமாகிறது, மருத்துவ முகாம் நடத்துங்கள்",ta,Health,Medium
+H018,"இரவில் திருடர்கள் வீடுகளுக்குள் புகுந்து திருடுகிறார்கள், போலீஸ் ரோந்து வேண்டும்",ta,Police,High
+H019,"हमारे मोहल्ले में दो दिन से पानी नहीं आया, कृपया जल्दी समाधान करें",hi,Water,Medium
+H020,"सड़क पर खुला मैनहोल है, किसी की जान जा सकती है",hi,Roads,High
+H021,"घर के बाहर बिजली का खंभा झुका हुआ है, गिरने का डर है",hi,Electricity,High
+H022,नाली जाम है और बदबू आ रही है,hi,Sanitation,Medium
+H023,"अस्पताल में डॉक्टर समय पर नहीं आते, मरीजों को इंतजार करना पड़ता है",hi,Health,Medium
+H024,"पास की दुकान पर रात में जुआ चलता है, पुलिस कार्रवाई करे",hi,Police,Medium
+H025,"మా వీధిలో నీళ్లు రావడం లేదు, దయచేసి చూడండి",te,Water,Medium
+H026,రోడ్డుపై పెద్ద గుంత వల్ల రోజూ ప్రమాదాలు జరుగుతున్నాయి,te,Roads,High
+H027,మా ఇంటి దగ్గర వీధి దీపాలు పని చేయడం లేదు,te,Electricity,Low
+H028,కాలువలో చెత్త నిండిపోయి దుర్వాసన వస్తోంది,te,Sanitation,Medium
+H029,"ఆసుపత్రిలో అంబులెన్స్ సేవ అందుబాటులో లేదు, అత్యవసరం",te,Health,High
+H030,"మా ప్రాంతంలో రాత్రిపూట దొంగతనాలు పెరిగాయి, పోలీసులు గస్తీ పెట్టాలి",te,Police,High
+H031,"street la thanni varala 4 days ah, please do something",tl,Water,High
+H032,"road la pallam romba irukku, vandi ottave mudiyala",tl,Roads,Medium
+H033,"current poidichu 2 days ah, transformer problem nu sollraanga",tl,Electricity,Medium
+H034,"kuppai thotti overflow aagi nikkuthu, konjam clean pannunga",tl,Sanitation,Low
+H035,"hospital la nurse yaarum illa, patient ku saline poda kooda aal illa",tl,Health,High
+H036,"night la bike racing pandraanga, thookam varala, police varanum",tl,Police,Medium

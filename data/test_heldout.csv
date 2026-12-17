@@ -1,0 +1,49 @@
+id,text,language,department,urgency,template_id,area,dup_group,dup_role,split
+P0005,"Contaminated, foul-smelling water is coming from the taps in Chromepet. Several residents have fallen sick. This is an emergency. Thank you.",en,Water,High,en-Water-1,Chromepet,,,test
+P0006,"Dear Officer, contaminated, foul-smelling water is coming from the taps in Medavakkam. Several residents have fallen sick. This is an emergency.",en,Water,High,en-Water-1,Medavakkam,,,test
+P0007,"Dear Officer, contaminated, foul-smelling water is coming from the taps in Pallavaram. Several residents have fallen sick. This is an emergency. Please look into this.",en,Water,High,en-Water-1,Pallavaram,,,test
+P0008,"Dear Officer, contaminated, foul-smelling water is coming from the taps in Velachery. Several residents have fallen sick. This is an emergency. Kindly do the needful.",en,Water,High,en-Water-1,Velachery,,,test
+P0013,Water supply in Ambattur is irregular and comes only for 20 minutes every alternate day. Please look into this.,en,Water,Medium,en-Water-3,Ambattur,,,test
+P0014,"Respected Sir/Madam, water supply in Porur is irregular and comes only for 20 minutes every alternate day.",en,Water,Medium,en-Water-3,Porur,,,test
+P0015,"Dear Officer, water supply in Porur is irregular and comes only for 20 minutes every alternate day. Kindly do the needful.",en,Water,Medium,en-Water-3,Porur,,,test
+P0016,Water supply in Medavakkam is irregular and comes only for 20 minutes every alternate day.,en,Water,Medium,en-Water-3,Medavakkam,,,test
+P0029,"An open manhole without a cover on the road in Ambattur is a serious danger to pedestrians, especially at night. Thank you.",en,Roads,High,en-Roads-1,Ambattur,,,test
+P0030,"Dear Officer, an open manhole without a cover on the road in Porur is a serious danger to pedestrians, especially at night. Please look into this.",en,Roads,High,en-Roads-1,Porur,,,test
+P0031,"Sir, an open manhole without a cover on the road in Medavakkam is a serious danger to pedestrians, especially at night.",en,Roads,High,en-Roads-1,Medavakkam,,,test
+P0032,"Respected Sir/Madam, an open manhole without a cover on the road in Tambaram is a serious danger to pedestrians, especially at night.",en,Roads,High,en-Roads-1,Tambaram,,,test
+P0037,Waterlogging after rain on the road in Tirupporur makes it difficult for vehicles to pass. Thank you.,en,Roads,Medium,en-Roads-3,Tirupporur,,,test
+P0038,"Sir, waterlogging after rain on the road in Ambattur makes it difficult for vehicles to pass.",en,Roads,Medium,en-Roads-3,Ambattur,,,test
+P0039,Waterlogging after rain on the road in Ambattur makes it difficult for vehicles to pass. Please look into this.,en,Roads,Medium,en-Roads-3,Ambattur,,,test
+P0040,"Sir, waterlogging after rain on the road in Tirupporur makes it difficult for vehicles to pass. Thank you.",en,Roads,Medium,en-Roads-3,Tirupporur,,,test
+P0053,"Respected Sir/Madam, the transformer in Guindy is sparking and smoking. It may catch fire. Please send a team right away.",en,Electricity,High,en-Electricity-1,Guindy,,,test
+P0054,The transformer in Velachery is sparking and smoking. It may catch fire. Please send a team right away. Kindly do the needful.,en,Electricity,High,en-Electricity-1,Velachery,,,test
+P0055,"Dear Officer, the transformer in Tirupporur is sparking and smoking. It may catch fire. Please send a team right away.",en,Electricity,High,en-Electricity-1,Tirupporur,,,test
+P0056,The transformer in Medavakkam is sparking and smoking. It may catch fire. Please send a team right away.,en,Electricity,High,en-Electricity-1,Medavakkam,,,test
+P0061,Voltage fluctuation in Medavakkam is damaging household appliances. Please look into this.,en,Electricity,Medium,en-Electricity-3,Medavakkam,,,test
+P0062,Voltage fluctuation in Adyar is damaging household appliances.,en,Electricity,Medium,en-Electricity-3,Adyar,,,test
+P0063,"Sir, voltage fluctuation in Sholinganallur is damaging household appliances. Please look into this.",en,Electricity,Medium,en-Electricity-3,Sholinganallur,,,test
+P0064,"Sir, voltage fluctuation in Tirupporur is damaging household appliances.",en,Electricity,Medium,en-Electricity-3,Tirupporur,,,test
+P0077,A dead animal has been lying on the road in Pallavaram for two days and is a serious health hazard.,en,Sanitation,High,en-Sanitation-1,Pallavaram,,,test
+P0078,"Dear Officer, a dead animal has been lying on the road in Medavakkam for two days and is a serious health hazard. Thank you.",en,Sanitation,High,en-Sanitation-1,Medavakkam,,,test
+P0079,"Dear Officer, a dead animal has been lying on the road in Tambaram for two days and is a serious health hazard.",en,Sanitation,High,en-Sanitation-1,Tambaram,,,test
+P0080,A dead animal has been lying on the road in Sholinganallur for two days and is a serious health hazard. Please look into this.,en,Sanitation,High,en-Sanitation-1,Sholinganallur,,,test
+P0085,"Sir, the open drain in Sholinganallur is clogged with plastic waste and breeding mosquitoes.",en,Sanitation,Medium,en-Sanitation-3,Sholinganallur,,,test
+P0086,The open drain in Ambattur is clogged with plastic waste and breeding mosquitoes. Kindly do the needful.,en,Sanitation,Medium,en-Sanitation-3,Ambattur,,,test
+P0087,The open drain in Guindy is clogged with plastic waste and breeding mosquitoes.,en,Sanitation,Medium,en-Sanitation-3,Guindy,,,test
+P0088,"Dear Officer, the open drain in Guindy is clogged with plastic waste and breeding mosquitoes.",en,Sanitation,Medium,en-Sanitation-3,Guindy,,,test
+P0101,"Sir, no ambulance has arrived for over an hour in Tirupporur for a patient with chest pain. This is an emergency.",en,Health,High,en-Health-1,Tirupporur,,,test
+P0102,No ambulance has arrived for over an hour in Sholinganallur for a patient with chest pain. This is an emergency. Please look into this.,en,Health,High,en-Health-1,Sholinganallur,,,test
+P0103,"Respected Sir/Madam, no ambulance has arrived for over an hour in Porur for a patient with chest pain. This is an emergency. Thank you.",en,Health,High,en-Health-1,Porur,,,test
+P0104,No ambulance has arrived for over an hour in Tirupporur for a patient with chest pain. This is an emergency.,en,Health,High,en-Health-1,Tirupporur,,,test
+P0109,"Dear Officer, dengue cases are rising in Perungalathur and fogging has not been done. Please look into this.",en,Health,Medium,en-Health-3,Perungalathur,,,test
+P0110,Dengue cases are rising in Medavakkam and fogging has not been done.,en,Health,Medium,en-Health-3,Medavakkam,,,test
+P0111,Dengue cases are rising in Tambaram and fogging has not been done. Please look into this.,en,Health,Medium,en-Health-3,Tambaram,,,test
+P0112,"Sir, dengue cases are rising in Tirupporur and fogging has not been done. Please look into this.",en,Health,Medium,en-Health-3,Tirupporur,,,test
+P0125,"Dear Officer, a group is threatening and harassing residents with weapons in Adyar. Please send police at once.",en,Police,High,en-Police-1,Adyar,,,test
+P0126,A group is threatening and harassing residents with weapons in Adyar. Please send police at once. Kindly do the needful.,en,Police,High,en-Police-1,Adyar,,,test
+P0127,"Respected Sir/Madam, a group is threatening and harassing residents with weapons in Tirupporur. Please send police at once.",en,Police,High,en-Police-1,Tirupporur,,,test
+P0128,"Dear Officer, a group is threatening and harassing residents with weapons in Porur. Please send police at once.",en,Police,High,en-Police-1,Porur,,,test
+P0133,"Respected Sir/Madam, two-wheeler thefts have increased in Tambaram in the last 4 weeks. Please look into this.",en,Police,Medium,en-Police-3,Tambaram,,,test
+P0134,Two-wheeler thefts have increased in Sholinganallur in the last 8 weeks. Thank you.,en,Police,Medium,en-Police-3,Sholinganallur,,,test
+P0135,"Respected Sir/Madam, two-wheeler thefts have increased in Medavakkam in the last 5 weeks. Thank you.",en,Police,Medium,en-Police-3,Medavakkam,,,test
+P0136,"Sir, two-wheeler thefts have increased in Tirupporur in the last 5 weeks.",en,Police,Medium,en-Police-3,Tirupporur,,,test
