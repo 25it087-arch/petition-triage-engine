@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login · Petition Triage Engine</title>
+<style>
+:root{--bg:#f7f1e3;--card:#fff;--ink:#0b2e1f;--mut:#5b6b62;--g:#0f5132;--line:#e4dcc7;--err:#c62828}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1a14;--card:#14261d;--ink:#e8f1ea;--mut:#93a89b;--g:#2fbf7a;--line:#254034}}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:16px}
+.box{width:100%;max-width:400px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.top{background:#0b2e1f;color:#fff;padding:20px;text-align:center}.top h1{margin:6px 0 2px;font-size:18px}.top small{color:#9fd8b7}
+.tabs{display:flex}.tabs button{flex:1;padding:12px;border:0;background:transparent;color:var(--mut);font:inherit;font-weight:600;cursor:pointer;border-bottom:2px solid var(--line)}
+.tabs button.on{color:var(--g);border-color:var(--g)}
+form{padding:20px;display:grid;gap:12px}label{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+input{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;margin-top:4px}
+button.go{background:var(--g);color:#fff;border:0;padding:12px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}
+#err{color:var(--err);min-height:20px;font-size:14px}.hint{font-size:13px;color:var(--mut);background:var(--bg);padding:10px;border-radius:8px}
+.hidden{display:none}
+</style></head><body>
+<div class="box">
+ <div class="top"><div style="font-size:28px">🏛️</div><h1>Petition Triage Engine</h1><small>Citizen grievance portal</small></div>
+ <div class="tabs"><button id="tl" class="on">Login</button><button id="tr">Register (citizen)</button></div>
+ <form id="f">
+  <div id="rn" class="hidden"><label>Full name<input id="name" autocomplete="name"></label></div>
+  <label>Username<input id="u" autocomplete="username" required></label>
+  <label>Password<input id="p" type="password" autocomplete="current-password" required></label>
+  <div id="err"></div>
+  <button class="go" id="go">Login</button>
+  <div class="hint" id="hint"><b>Demo accounts</b><br>Clerk: <code>clerk</code> / <code>clerk123</code><br>Citizen: <code>citizen</code> / <code>citizen123</code></div>
+ </form>
+</div>
+<script>
+let mode="login";const $=s=>document.querySelector(s);
+function set(m){mode=m;$("#tl").classList.toggle("on",m=="login");$("#tr").classList.toggle("on",m=="register");
+ $("#rn").classList.toggle("hidden",m=="login");$("#hint").classList.toggle("hidden",m=="register");$("#go").textContent=m=="login"?"Login":"Create account";$("#err").textContent=""}
+$("#tl").onclick=()=>set("login");$("#tr").onclick=()=>set("register");
+$("#f").onsubmit=async e=>{e.preventDefault();$("#go").disabled=true;
+ const body={username:$("#u").value,password:$("#p").value,name:$("#name").value};
+ const r=await fetch(mode=="login"?"/api/login":"/api/register",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+ const d=await r.json();$("#go").disabled=false;
+ if(r.ok)location.href="/";else $("#err").textContent=d.error||"Something went wrong"};
+fetch("/api/me").then(r=>{if(r.ok)location.href="/"});
+</script></body></html>

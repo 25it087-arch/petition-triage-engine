@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Petition Triage Engine</title>
+<style>
+:root{--bg:#f7f1e3;--card:#fff;--ink:#0b2e1f;--mut:#5b6b62;--g:#0f5132;--g2:#1f9d62;--line:#e4dcc7;--hi:#c62828;--me:#e08a00;--lo:#2e7d32}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1a14;--card:#14261d;--ink:#e8f1ea;--mut:#93a89b;--g:#2fbf7a;--g2:#2fbf7a;--line:#254034}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,"Noto Sans Tamil","Noto Sans Devanagari","Noto Sans Telugu",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#0b2e1f;color:#fff;padding:14px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header h1{font-size:18px;margin:0}header small{color:#9fd8b7}
+nav{margin-left:auto;display:flex;gap:6px}nav button{background:transparent;border:1px solid #2f6b4d;color:#cfe9d8;padding:7px 14px;border-radius:8px;cursor:pointer}
+nav button.on{background:#1f9d62;color:#fff;border-color:#1f9d62}
+main{max-width:1100px;margin:20px auto;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+h2{margin:0 0 10px;font-size:16px}textarea,select,input{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+textarea{min-height:110px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:0 0 auto}
+button.pri{background:var(--g);color:#fff;border:0;padding:10px 18px;border-radius:8px;cursor:pointer;font-weight:600}
+button.sec{background:transparent;border:1px solid var(--line);color:var(--ink);padding:8px 12px;border-radius:8px;cursor:pointer}
+button:disabled{opacity:.5}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.chip{font-size:12px;padding:4px 9px;border-radius:99px;border:1px solid var(--line);cursor:pointer;background:var(--bg)}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700;color:#fff}
+.High{background:var(--hi)}.Medium{background:var(--me)}.Low{background:var(--lo)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.kv{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}.big{font-size:20px;font-weight:700}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--g2)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mut);text-transform:uppercase}
+.dup{border-left:4px solid var(--me);padding:8px 12px;margin-top:8px;background:var(--bg);border-radius:6px}
+.hidden{display:none}.mut{color:var(--mut)}.err{color:var(--hi)}
+.stat{display:flex;gap:8px;align-items:center;margin:5px 0;font-size:13px}.stat span:first-child{width:110px}.stat .bar{flex:1}
+svg text{fill:var(--ink);font-size:10px}
+</style></head><body>
+<header><h1>🏛️ Petition Triage Engine <small>— citizen grievances → department · urgency · summary · duplicates</small></h1>
+<nav><button data-t="submit" class="on">Submit petition</button><button data-t="clerk">Clerk view</button><button data-t="insights">Insights</button></nav><span id="who" style="color:#cfe9d8;font-size:13px"></span><button id="logout" style="background:transparent;border:1px solid #2f6b4d;color:#cfe9d8;padding:7px 12px;border-radius:8px;cursor:pointer">Logout</button></header>
+<main>
+<section id="submit">
+ <div class="card"><h2>1 · Write, speak or paste a petition (English, தமிழ், हिन्दी, తెలుగు, Tanglish)</h2>
+  <textarea id="text" placeholder="e.g. No drinking water in Chromepet for 4 days. Children and elderly are suffering…"></textarea>
+  <div class="row" style="margin-top:10px">
+   <button class="pri" id="analyze">Analyze</button><button class="sec" id="submitBtn">Analyze &amp; file petition</button>
+   <select id="vlang" style="width:auto"><option value="en-IN">🎤 English</option><option value="ta-IN">🎤 தமிழ்</option><option value="hi-IN">🎤 हिन्दी</option><option value="te-IN">🎤 తెలుగు</option></select>
+   <button class="sec" id="mic">🎤 Speak</button><span id="msg" class="mut"></span></div>
+  <div class="chips" id="samples"></div></div>
+ <div id="result" class="hidden"></div>
+ <div class="card" id="mine" style="display:none"><h2>My petitions</h2><div id="mylist" class="mut"></div></div>
+ <div class="card"><h2>Track a petition</h2><div class="row"><input id="trackId" placeholder="Petition ID, e.g. 110" style="width:200px"><button class="sec" id="trackBtn">Track</button></div><div id="track" class="mut" style="margin-top:10px"></div></div>
+</section>
+
+<section id="clerk" class="hidden"><div class="card"><h2>Clerk review queue <small class="mut">(High urgency first · repeat complaints grouped)</small></h2>
+ <div class="row"><select id="fd" style="width:auto"><option value="">All departments</option></select><select id="fu" style="width:auto"><option value="">All urgency</option><option>High</option><option>Medium</option><option>Low</option></select>
+ <select id="fs" style="width:auto"><option value="">All status</option><option>New</option><option>Routed</option><option>In Progress</option><option>Resolved</option><option>Rejected</option></select>
+ <label class="mut"><input type="checkbox" id="fh" style="width:auto"> hide repeats</label></div>
+ <div style="overflow-x:auto;margin-top:10px"><table id="q"></table></div></div></section>
+
+<section id="insights" class="hidden"><div class="grid" id="kpis"></div>
+ <div class="grid"><div class="card"><h2>By department</h2><div id="sd"></div></div><div class="card"><h2>By urgency</h2><div id="su"></div></div><div class="card"><h2>By language</h2><div id="sl"></div></div></div>
+ <div class="card"><h2>Complaint hotspots (Chennai region)</h2><svg id="map" viewBox="0 0 600 340" style="width:100%;background:var(--bg);border-radius:8px"></svg></div>
+ <div class="card"><h2>Most repeated grievances</h2><div id="rep"></div></div>
+ <div class="card"><h2>Model quality (held-out test)</h2><div id="met" class="mut">Run <code>python evaluate.py</code></div></div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s), api=(u,o)=>fetch(u,o).then(r=>{if(r.status==401){location.href="/login";throw 0}return r.json()});
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const DEPTS=["Electricity","Health","Police","Roads","Sanitation","Water"];
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("on",x==b));
+ ["submit","clerk","insights"].forEach(t=>$("#"+t).classList.toggle("hidden",t!=b.dataset.t));if(b.dataset.t=="clerk")loadQ();if(b.dataset.t=="insights")loadInsights()});
+function loadSamples(){api("/api/samples").then(s=>{$("#samples").innerHTML=s.map((x,i)=>`<span class="chip" data-i="${i}" title="${esc(x.kind=='repeat'?'Re-worded copy of a petition already in the system':'New messy petition')}">${x.kind=='repeat'?'🔁':'🆕'} ${esc(x.label)}</span>`).join("");
+ document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{$("#text").value=s[c.dataset.i].text})})}
+
+let ME=null;
+async function boot(){ME=await api("/api/me");$("#who").textContent="👤 "+ME.name+" ("+ME.role+")";
+ if(ME.role!="clerk"){document.querySelectorAll('nav button[data-t="clerk"],nav button[data-t="insights"]').forEach(b=>b.style.display="none");$("#mine").style.display="";loadMine()}
+ loadSamples()}
+async function loadMine(){const r=await api("/api/my-petitions");
+ $("#mylist").innerHTML=r.length?r.map(p=>`<div style="padding:6px 0;border-bottom:1px solid var(--line)"><b>#${p.id}</b> ${badge(p.urgency)} ${esc(p.department)} — <b>${esc(p.status)}</b><div>${esc(p.summary)}</div></div>`).join(""):"You have not filed any petition yet."}
+$("#logout").onclick=async()=>{await fetch("/api/logout",{method:"POST"});location.href="/login"};
+const badge=u=>`<span class="badge ${u}">${u}</span>`;
+function show(a,saved){
+ const dups=a.duplicates.map(d=>`<div class="dup"><b>Possible repeat of #${d.id}</b> · match ${(d.score*100).toFixed(0)}%<div class="mut">${esc(d.reason)}</div><div>${esc(d.text)}</div></div>`).join("")||`<div class="mut">No earlier similar petition found.</div>`;
+ $("#result").innerHTML=`<div class="card"><h2>${saved?`✅ Filed as petition #${a.id}`:"Triage result"}</h2><div class="grid">
+ <div><div class="kv">Department</div><div class="big">${esc(a.department)}</div><div class="bar"><i style="width:${a.department_confidence*100}%"></i></div><div class="mut">${(a.department_confidence*100).toFixed(0)}% confidence · alt: ${a.top_departments.slice(1).map(x=>x.department+" "+(x.p*100).toFixed(0)+"%").join(", ")}</div></div>
+ <div><div class="kv">Urgency</div><div class="big">${badge(a.urgency)}</div><div class="mut">${esc(a.urgency_reason)}</div></div>
+ <div><div class="kv">Language / location</div><div class="big">${esc(a.language_name)}</div><div class="mut">${esc(a.location||"location not detected")}</div></div></div>
+ <div style="margin-top:12px"><div class="kv">One-line summary</div><div>${esc(a.summary)}</div><div class="mut">${esc(a.summary_en)}</div></div>
+ <div style="margin-top:12px"><div class="kv">Duplicate / repeat check</div>${dups}</div></div>`;
+ $("#result").classList.remove("hidden")}
+async function run(save){const text=$("#text").value.trim();$("#msg").textContent="Working…";
+ const r=await api(save?"/api/petitions":"/api/analyze",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text})});
+ $("#msg").innerHTML=r.error?`<span class="err">${esc(r.error)}</span>`:"";if(!r.error){show(r,save);if(save&&ME&&ME.role!="clerk")loadMine()}}
+$("#analyze").onclick=()=>run(false);$("#submitBtn").onclick=()=>run(true);
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+$("#mic").onclick=()=>{if(!SR){$("#msg").textContent="Speech input needs Chrome/Edge.";return}
+ const r=new SR();r.lang=$("#vlang").value;r.onresult=e=>{$("#text").value=e.results[0][0].transcript};r.onerror=e=>{$("#msg").textContent="Mic error: "+e.error};r.onstart=()=>$("#msg").textContent="Listening…";r.onend=()=>{if($("#msg").textContent=="Listening…")$("#msg").textContent=""};r.start()};
+$("#trackBtn").onclick=async()=>{const r=await api("/api/petitions/"+$("#trackId").value.trim());
+ $("#track").innerHTML=r.error?`<span class="err">${esc(r.error)}</span>`:`<div>${badge(r.urgency)} <b>${esc(r.department)}</b> · status: <b>${esc(r.status)}</b></div>`+r.events.map(e=>`<div>• ${esc(e.ts.replace("T"," "))} — ${esc(e.message)}</div>`).join("")};
+$("#fd").innerHTML+=DEPTS.map(d=>`<option>${d}</option>`).join("");
+["fd","fu","fs","fh"].forEach(i=>$("#"+i).onchange=loadQ);
+async function loadQ(){const p=new URLSearchParams();if($("#fd").value)p.set("department",$("#fd").value);if($("#fu").value)p.set("urgency",$("#fu").value);if($("#fs").value)p.set("status",$("#fs").value);if($("#fh").checked)p.set("hide_duplicates","1");
+ const rows=await api("/api/petitions?"+p);
+ $("#q").innerHTML=`<tr><th>#</th><th>Urgency</th><th>Petition</th><th>Dept (route)</th><th>Status</th><th>Flags</th></tr>`+rows.map(r=>`<tr>
+ <td>${r.id}</td><td>${badge(r.urgency)}</td><td><div>${esc(r.summary)}</div><div class="mut">${esc(r.urgency_reason)} · ${esc(r.location||"")} · ${esc(r.language)}</div></td>
+ <td><select data-id="${r.id}" data-f="department" style="width:auto">${DEPTS.map(d=>`<option ${d==r.department?"selected":""}>${d}</option>`).join("")}</select></td>
+ <td><select data-id="${r.id}" data-f="status" style="width:auto">${["New","Routed","In Progress","Resolved","Rejected"].map(d=>`<option ${d==r.status?"selected":""}>${d}</option>`).join("")}</select></td>
+ <td>${r.dup_of?`<span class="badge Medium">repeat of #${r.dup_of}</span>`:""}${r.repeat_count?`<span class="badge High">${r.repeat_count} repeats</span>`:""}</td></tr>`).join("");
+ document.querySelectorAll("#q select").forEach(s=>s.onchange=()=>api("/api/petitions/"+s.dataset.id,{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({[s.dataset.f]:s.value})}))}
+const bars=(o,tot)=>Object.entries(o).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="stat"><span>${esc(k)}</span><div class="bar"><i style="width:${v/tot*100}%"></i></div><span>${v}</span></div>`).join("");
+async function loadInsights(){const s=await api("/api/stats");
+ $("#kpis").innerHTML=[["Petitions",s.total],["Repeat complaints",s.duplicates],["High urgency",s.by_urgency.High||0],["Open (New)",s.by_status.New||0]].map(([k,v])=>`<div class="card"><div class="kv">${k}</div><div class="big">${v}</div></div>`).join("");
+ $("#sd").innerHTML=bars(s.by_department,s.total);$("#su").innerHTML=bars(s.by_urgency,s.total);$("#sl").innerHTML=bars(s.by_language,s.total);
+ const la=s.hotspots.map(h=>h.lat),lo=s.hotspots.map(h=>h.lon),mx=Math.max(...s.hotspots.map(h=>h.count),1);
+ const [a0,a1,o0,o1]=[Math.min(...la)-.03,Math.max(...la)+.03,Math.min(...lo)-.03,Math.max(...lo)+.03];
+ $("#map").innerHTML=s.hotspots.map(h=>{const x=40+(h.lon-o0)/(o1-o0)*520,y=300-(h.lat-a0)/(a1-a0)*270,r=8+22*h.count/mx;
+  return `<circle cx="${x}" cy="${y}" r="${r}" fill="${h.high/h.count>.5?'#c62828':'#e08a00'}" fill-opacity=".55"/><text x="${x}" y="${y+r+10}" text-anchor="middle">${h.area} (${h.count})</text>`}).join("");
+ $("#rep").innerHTML=s.top_repeats.map(t=>`<div>#${t.id} · <b>${esc(t.department)}</b> · ${esc(t.location||"")} — ${esc(t.summary)} <span class="badge High">${t.repeats} repeats</span></div>`).join("")||"<span class='mut'>No repeats yet — file a similar petition.</span>";
+ const m=await api("/api/metrics");if(!m.error){const f=(x)=>(x*100).toFixed(1)+"%",h=m.heldout_templates,k=m.hard_messy_multilingual,d=m.duplicates;
+  $("#met").innerHTML=`<table><tr><th>Test set</th><th>n</th><th>Dept acc.</th><th>Urgency acc.</th><th>High-urgency recall</th></tr>
+  <tr><td>Held-out templates (unseen wording)</td><td>${h.n}</td><td>${f(h.department_accuracy)}</td><td>${f(h.urgency_accuracy)}</td><td>${f(h.urgency_high_recall)}</td></tr>
+  <tr><td>Hard messy multilingual</td><td>${k.n}</td><td>${f(k.department_accuracy)}</td><td>${f(k.urgency_accuracy)}</td><td>${f(k.urgency_high_recall)}</td></tr></table>
+  <p>Duplicate detection: precision ${f(d.precision)}, recall ${f(d.recall)}, F1 ${d.f1} @ threshold ${d.best_threshold}. Full failure list: <code>reports/error_analysis.md</code></p>`}}
+boot();
+</script></body></html>
